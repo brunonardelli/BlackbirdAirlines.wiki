@@ -11,5 +11,5 @@ Blackbird Airlines é uma companhia aérea que visa o conforto de seus clientes,
 
 #### Bruno
 
-#### Felipe
+#### Felipe José de Castro
 > Fluente em inglês, atualmente cursa ciências da computação e possui conhecimentos de programação em C, C++, Python e Java Script, pretende trabalhar na área de segurança digital.
