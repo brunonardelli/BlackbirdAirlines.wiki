@@ -8,7 +8,7 @@ Blackbird Airlines é uma companhia aérea que visa o conforto de seus clientes,
 > Estudante de marketing digital e ciência da computação, finalizando certificação em engenheiro de blockchain. Conhecimentos de programação em JavaScript, Go e Solidity. Possuo certificação em Google BigQuery e Google Cloud. Falo portugues, inglês e italiano.
 
 #### Breno Ferreira Pinho
-> Estudante de Ciências da Computação na Universidade Presbiteriana Mackenzie, possui conhecimento em Python, C, C++ e visa como objetivo se tornar um profissional na área de Big Data.
+> Estudante de Ciências da Computação na Universidade Presbiteriana Mackenzie, possui conhecimento em Python, C, C++ e viso como objetivo se tornar um profissional na área de Big Data.
 
 #### Bruno
 
