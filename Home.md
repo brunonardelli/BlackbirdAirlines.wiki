@@ -5,4 +5,10 @@ Blackbird Airlines é uma companhia aérea que visa o conforto de seus clientes,
 
 ## Autores
 
+### André
+
 ### Breno
+
+### Bruno
+
+### Felipe
