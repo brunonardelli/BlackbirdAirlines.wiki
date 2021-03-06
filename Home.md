@@ -5,7 +5,7 @@ Blackbird Airlines é uma companhia aérea que visa o conforto de seus clientes,
 
 ## Autores
 #### André Schumann Rosso Junior
-> Estudante de Marketing Digital e Ciência da Computação, finalizando certificação em engenheiro de blockchain. Conhecimentos de programação em JavaScript, Go e Solidity. Possuo certificação em Google BigQuery e Google Cloud. Falo portugues, inglês e italiano.
+> Estudante de Marketing Digital e Ciência da Computação, finalizando certificação em Engenheiro de Blockchain. Conhecimentos de programação em JavaScript, Go e Solidity. Possuo certificação em Google BigQuery e Google Cloud. Falo Portugues, Inglês e Italiano.
 
 #### Breno Ferreira Pinho
 > Estudante de Ciência da Computação na Universidade Presbiteriana Mackenzie, possui conhecimento em Python, C, C++ e viso como objetivo se tornar um profissional na área de Big Data.
