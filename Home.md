@@ -3,6 +3,26 @@
 <h2>📝 Descrição do Projeto</h2>
 Blackbird Airlines é uma companhia aérea que visa o conforto de seus clientes, nós disponibilizamos para os nossos clientes toda a segurança e conforto que começa a partir da compra de seu assento até a chegada em seu destino. Nosso sistema de reservas conta com um sistema altamente seguro, automático e tecnológico. Contamos também com atendimento 24/7 através de nossos chatbots.
 
+<h2>⚠️ Diagrama de Caso de Uso</h2>
+
+<h2>⚠️ Fluxo Principal</h2>
+<table class="fp">
+  <tr>
+    <th class="fp"><b>Ações do Cliente</b></th>
+    <th class="fp"><b>Ações do Sistema</b></th>
+  </tr>
+  <tr>
+    <td class="fp">...</td>
+    <td class="fp">...</td>
+  </tr>
+  <tr>
+    <td class="fp">...</td>
+    <td class="fp">...</td>
+  </tr>
+</table>
+
+<h2>⚠️ Fluxo Alternativo</h2>
+
 <h2>🎓 Conheça nossa Equipe</h2>
 <h4>André Schumann Rosso Junior</h4>
 <blockquote>Estudante de Marketing Digital e Ciência da Computação, finalizando certificação em Engenheiro de Blockchain. Conhecimentos de programação em 
