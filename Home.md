@@ -11,16 +11,23 @@ Blackbird Airlines é uma companhia aérea que visa o conforto de seus clientes,
 <h2>⚠️ Fluxo Principal</h2>
 <table class="fp">
   <tr>
-    <th class="Cliente"><b>Ações do Cliente</procura e compra a passagem></th>
+    <th class="fp"><b>Ações do Sistema</b></th>
     <th class="fp"><b>Ações do Sistema</b></th>
   </tr>
   <tr>
-    <td class="fp">...</td>
-    <td class="fp">...</td>
+    <td class="fp">Cliente</td>
+    <td class="fp">Procura e compra a passagem</td>
   </tr>
   <tr>
-    <td class="fp">...</td>
-    <td class="fp">...</td>
+    <td class="fp">Atendente</td>
+    <td class="fp">Atende o cliente na hora do check-in</td>
+  </tr>
+<td class="fp">Robô</td>
+    <td class="fp">Transação de informação entre os atores</td>
+  </tr>
+  <tr>
+    <td class="fp">Tripulação</td>
+    <td class="fp">Realiza o transporte dos clientes até o destino</td>
   </tr>
 </table>
 
