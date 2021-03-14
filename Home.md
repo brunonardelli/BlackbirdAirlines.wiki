@@ -36,5 +36,5 @@ profissional na área de Big Data.</blockquote>
 <blockquote>Estudante de Ciência da Computação, participa da Atlética TecMack e da Liga Acadêmica Estudantil IA e Ciência de Dados no Mackenzie. Tem interesse em fazer uma Iniciação Científica, trabalhar na área de Business Intelligence ou Data Science.</blockquote>
 
 <h4>Felipe José de Castro</h4>
-<blockquote>Fluente em inglês, atualmente cursa Ciência da Computação e possui conhecimentos de programação em C, C++, Python e Java Script, pretende trabalhar 
+<blockquote>Fluente em inglês e em espanhol, atualmente cursa Ciência da Computação e possui conhecimentos de programação em C, C++, Python e Java Script, pretende trabalhar 
 na área de segurança digital.</blockquote>
