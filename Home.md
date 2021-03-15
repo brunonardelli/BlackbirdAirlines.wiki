@@ -66,7 +66,7 @@ BlackBird Airlines
   </tr>
   <tr>
     <td class="fp">9. Atendente faz o check-in do Cliente</td>
-    <td class="fp">10. Sistema gera ticket possibilitando a impressão</td>
+    <td class="fp">10. Sistema gera ticket em QR Code</td>
   </tr>
 </table>
 
