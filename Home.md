@@ -5,7 +5,10 @@ Blackbird Airlines é uma companhia aérea que visa o conforto de seus clientes,
 
 <h2>🧾 Diagrama de Modelo de Negócio</h2>
 <h3>Cliente</h3>
-<blockquote></blockquote>
+- Solicitar Reserva
+- Adicionar Informações Pessoais
+- Solicitar Suporte
+- Realizar Pagamento
 
 ![](https://github.com/bruno-nard/BlackbirdAirlines/blob/main/Wiki_Images/MN.jpg)
 
