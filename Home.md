@@ -41,6 +41,12 @@ BlackBird Airlines
 - Realizar Serviço de Bordo
 - Aterrissar no Destino
 
+![](https://github.com/bruno-nard/BlackbirdAirlines/blob/main/Wiki_Images/MN.jpg)
+
+
+<h2>⚠️ Diagrama de Caso de Uso</h2>
+
+<h2>⚠️ Fluxo Principal</h2>
 
 <table class="fp">
   <tr>
@@ -63,13 +69,6 @@ BlackBird Airlines
     <td class="fp">10. Sistema gera ticket possibilitando a impressão</td>
   </tr>
 </table>
-
-![](https://github.com/bruno-nard/BlackbirdAirlines/blob/main/Wiki_Images/MN.jpg)
-
-
-<h2>⚠️ Diagrama de Caso de Uso</h2>
-
-<h2>⚠️ Fluxo Principal</h2>
 
 <h2>⚠️ Fluxo Alternativo</h2>
 
