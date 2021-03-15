@@ -52,15 +52,15 @@ BlackBird Airlines
     <td class="fp">2. Sistema busca pelos voos disponíveis no dia <br /> 3. Sistema exibe os voos disponíveis para o Cliente</td>
   </tr>
   <tr>
-    <td class="fp">4. Cliente solicita a reserva</td>
-    <td class="fp">5. Sistema envia a solicitação para o Robô avaliar</td>
+    <td class="fp">4. Cliente seleciona uma "reserva"</td>
+    <td class="fp">5. Sistema exibe informações detalhadas do voo</td>
   </tr>
-<td class="fp">6. Cliente preenche o formulário com os dados</td>
-    <td class="fp">7. Sistema verifica se os campos estão preenchidos<br /> corretamente e envia ao Robô</td>
+<td class="fp">6. Cliente analisa e solicita reserva<br /> 7. Cliente preenche o formulário com os dados</td>
+    <td class="fp">8. Sistema verifica se os campos estão preenchidos<br /> corretamente e envia ao Robô</td>
   </tr>
   <tr>
-    <td class="fp">8. Atendente faz o check-in do Cliente</td>
-    <td class="fp">9. Sistema gera ticket possibilitando a impressão</td>
+    <td class="fp">9. Atendente faz o check-in do Cliente</td>
+    <td class="fp">10. Sistema gera ticket possibilitando a impressão</td>
   </tr>
 </table>
 
