@@ -33,30 +33,31 @@ Blackbird Airlines é uma companhia aérea que visa o conforto de seus clientes,
 - Realizar Serviço de Bordo
 - Aterrissar no Destino
 
-![](https://github.com/bruno-nard/BlackbirdAirlines/blob/main/Wiki_Images/MN.jpg)
-
 
 <table class="fp">
   <tr>
-    <th class="fp"><b>Atores</b></th>
-    <th class="fp"><b>Atividades</b></th>
+    <th class="fp"><b>Ações do Ator</b></th>
+    <th class="fp"><b>Ações do Sistema</b></th>
   </tr>
   <tr>
-    <td class="fp">Cliente</td>
-    <td class="fp">Procura e compra a passagem</td>
+    <td class="fp">1. Cliente informa o dia que deseja viajar</td>
+    <td class="fp">2. Sistema busca pelos voos disponíveis no dia <br /> 3. Sistema exibe os voos disponíveis para o Cliente</td>
   </tr>
   <tr>
-    <td class="fp">Atendente</td>
-    <td class="fp">Atende o cliente na hora do check-in</td>
+    <td class="fp">4. Cliente solicita a reserva</td>
+    <td class="fp">5. Sistema envia a solicitação para o Robô avaliar</td>
   </tr>
-<td class="fp">Robô</td>
-    <td class="fp">Transação de informação entre os atores</td>
+<td class="fp">6. Cliente preenche o formulário com os dados</td>
+    <td class="fp">7. Sistema verifica se os campos estão preenchidos<br /> corretamente e envia ao Robô</td>
   </tr>
   <tr>
-    <td class="fp">Tripulação</td>
-    <td class="fp">Realiza o transporte dos clientes até o destino</td>
+    <td class="fp">8. Atendente faz o check-in do Cliente</td>
+    <td class="fp">9. Sistema gera ticket possibilitando a impressão</td>
   </tr>
 </table>
+
+![](https://github.com/bruno-nard/BlackbirdAirlines/blob/main/Wiki_Images/MN.jpg)
+
 
 <h2>⚠️ Diagrama de Caso de Uso</h2>
 
