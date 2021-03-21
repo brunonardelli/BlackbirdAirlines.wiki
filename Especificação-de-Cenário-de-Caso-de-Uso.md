@@ -1,4 +1,4 @@
-<h2> 📊 Regras de Negócio</h2>
+<h2>📊Regras de Negócio</h2>
 
 - <b>RN1:</b> O cliente deverá escolher o voo de acordo com a disponibilidade de voos baseados na origem, destino e data.
 - <b>RN2:</b> Enquanto estiver em busca, deve-se executar algum tipo de ação em 10 minutos, antes que a página expire.
@@ -11,7 +11,7 @@
 - <b>RN9:</b> O reembolso possui uma taxa de acordo com a tarifa dos bilhetes.
 <br/><br/>
 
-<h2>Lista de Processos</h2>
+<h2>📑Lista de Processos</h2>
 
 <table class="cdu">
   <tr>
