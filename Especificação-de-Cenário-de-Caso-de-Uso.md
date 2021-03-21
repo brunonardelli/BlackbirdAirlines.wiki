@@ -1,4 +1,4 @@
-<h2>📊Regras de Negócio</h2>
+<h2>📊 Regras de Negócio</h2>
 
 - <b>RN1:</b> O cliente deverá escolher o voo de acordo com a disponibilidade de voos baseados na origem, destino e data.
 - <b>RN2:</b> Enquanto estiver em busca, deve-se executar algum tipo de ação em 10 minutos, antes que a página expire.
@@ -9,9 +9,10 @@
 - <b>RN7:</b> O bilhete/QR Code será emitido após o check-in.
 - <b>RN8:</b> Não haverá taxas extras se a bagagem respeitar o limite de  23 kg.
 - <b>RN9:</b> O reembolso possui uma taxa de acordo com a tarifa dos bilhetes.
+- <b>RN10:</b> Os tripulantes verificam os documentos do passageiro antes de embarcar na aeronave.
 <br/><br/>
 
-<h2>📄Lista de Processos</h2>
+<h2>📄 Lista de Processos</h2>
 
 <table class="cdu">
   <tr>
@@ -49,7 +50,7 @@
   </tr>
 </table>
 <br>
-<h2>📘Dicionário</h2>
+<h2>📘 Dicionário</h2>
 
 <table class="cdu">
   <tr>
@@ -171,4 +172,68 @@
     <td class="cdu"> - Processo em que os tripulantes prestam serviços servindo os clientes em voos que duram mais de 2 horas.<br/>
     </td>
   </tr>
+</table>
+
+<h2>Caso de Uso - Visão Cliente </h2>
+
+<table class="cdu">
+  <tr>
+    <th class="cdu"><b>Identificador</b></th>
+    <th class="cdu"><b>BBA-C0001</b></th>
+  </tr>
+
+  <tr>
+    <td class="cdu"><b>Nome</b></td>
+    <td class="cdu"> - Comprar Passagem<br/>
+    </td>
+  </tr>
+
+  <tr>
+    <td class="cdu"><b>Atores</b></td>
+    <td class="cdu"> - Cliente(principal), Robô, Tripulação, Atendente <br/>
+    </td>
+  </tr>
+
+  <tr>
+    <td class="cdu"><b>Sumário</b></td>
+    <td class="cdu"> - Comprar passagem para o local escolhido pelo cliente <br/>
+    </td>
+  </tr>
+
+  <tr>
+    <td class="cdu"><b>Complexidade</b></td>
+    <td class="cdu"> - Complexo <br/>
+    </td>
+  </tr>
+  
+  <tr>
+    <td class="cdu"><b>Regras de Negócio</b></td>
+    <td class="cdu"> - RN1, RN2, RN3, RN4 <br/>
+    </td>
+  </tr>
+  
+  <tr>
+    <td class="cdu"><b>Pré-Condições</b></td>
+    <td class="cdu"> - Existir assento disponível <br/>
+    </td>
+  </tr>
+  
+   <tr>
+    <td class="cdu"><b>Pós-Condições</b></td>
+    <td class="cdu"> - Pagar valor da passagem <br/>
+    </td>
+  </tr>
+  
+  <tr>
+    <td class="cdu"><b>Pontos de Inclusão</b></td>
+    <td class="cdu"> - Não há <br/>
+    </td>
+  </tr>
+  
+  <tr>
+    <td class="cdu"><b>Pontos de Extensão</b></td>
+    <td class="cdu"> - Cancelar reserva <br/>
+    </td>
+  </tr>
+
 </table>
