@@ -361,8 +361,8 @@
   </tr>
 
   <tr>
-    <td class="cdu"> - 5.1. Robô notifica ao Cliente que o pagamento foi recusado  <br/>
-					 - 5.2. Cliente volta para o Passo 3 <br/>
+    <td class="cdu"> - 5.1. Robô notifica ao Cliente que o pagamento foi recusado<br/>
+					 - 5.2. Cliente volta para o Passo 3<br/>
     <td class="cdu"> - 
     </td>
   </tr>
