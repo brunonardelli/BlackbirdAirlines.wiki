@@ -32,3 +32,27 @@ Blackbird Airlines é uma companhia aérea que visa o conforto de seus clientes,
 - Aterrissar no Destino
 
 ![](https://github.com/bruno-nard/BlackbirdAirlines/blob/main/Wiki_Images/ModeloNegocio.JPG)
+
+<h2> Fluxo Principal</h2>
+
+<table class="fp">
+  <tr>
+    <th class="fp"><b>Ações do Ator</b></th>
+    <th class="fp"><b>Ações do Sistema</b></th>
+  </tr>
+  <tr>
+    <td class="fp">1. Cliente informa o dia que deseja viajar</td>
+    <td class="fp">2. Sistema busca pelos voos disponíveis no dia <br /> 3. Sistema exibe os voos disponíveis para o Cliente</td>
+  </tr>
+  <tr>
+    <td class="fp">4. Cliente seleciona uma "reserva"</td>
+    <td class="fp">5. Sistema exibe informações detalhadas do voo</td>
+  </tr>
+<td class="fp">6. Cliente analisa e solicita reserva<br /> 7. Cliente preenche o formulário com os dados</td>
+    <td class="fp">8. Sistema verifica se os campos estão preenchidos<br /> corretamente e envia ao Robô</td>
+  </tr>
+  <tr>
+    <td class="fp">9. Atendente faz o check-in do Cliente</td>
+    <td class="fp">10. Sistema gera ticket em QR Code</td>
+  </tr>
+</table>
