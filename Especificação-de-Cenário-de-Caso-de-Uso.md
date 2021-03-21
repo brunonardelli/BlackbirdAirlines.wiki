@@ -235,8 +235,10 @@
     <td class="cdu"> - Cancelar reserva <br/>
     </td>
   </tr>
+</table>
 
 <h2>Fluxo Principal - Visão Cliente </h2>
+
 <table class="cdu">
   <tr>
     <th class="cdu"><b>Ações do Ator</b></th>
@@ -271,7 +273,8 @@
 						- 13. Atendente pesa a bagagem do Cliente<br/>
 						- 14. Cliente é recepcionado pela Tripulação<br/>
 						- 15. Tripulação realiza o voo para os Clientes </td><br/>
-    <td class="cdu"> -  - <br/>
+    <td class="cdu">	- 16. Sistema verifica se o passageiro viajou <br/>
+						- 17. Sistema atualiza as informações da reserva.<br/>
     </td>
   </tr>
 </table>
