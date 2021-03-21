@@ -48,3 +48,34 @@
     </td>
   </tr>
 </table>
+
+<table class="cdu">
+  <tr>
+    <th class="cdu"><b>Atores</b></th>
+    <th class="cdu"><b>Descrição</b></th>
+  </tr>
+
+  <tr>
+    <td class="cdu"><b>Cliente</b></td>
+    <td class="cdu"> - Pessoa física ou jurídica, que possui interesse em comprar uma passagem aérea.<br/>
+    </td>
+  </tr>
+
+  <tr>
+    <td class="cdu"><b>Robô</b></td>
+    <td class="cdu"> - Bot que gerencia as compras das passagens, avaliando as reservas, aprovando pagamentos e posteriormente envia as informações de voo para o piloto.<br/>
+    </td>
+  </tr>
+
+  <tr>
+    <td class="cdu"><b>Atendente</b></td>
+    <td class="cdu"> - Presta suporte ao cliente ao chegar no aeroporto, pesando a bagagem, fazendo o check-in e guiando o cliente para a sala de embarque.<br/>
+    </td>
+  </tr>
+
+  <tr>
+    <td class="cdu"><b>Tripulação</b></td>
+    <td class="cdu"> - Composta por piloto, que é responsável por conduzir o avião até o destino e comissários de bordo, que verificam os documentos e realizam o serviço de bordo.<br/>
+    </td>
+  </tr>
+</table>
