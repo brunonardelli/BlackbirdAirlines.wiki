@@ -250,26 +250,27 @@
   </tr>
 
   <tr>
-    <td class="cdu"> - 3. Realiza a reserva efetuando a compra</td>
+    <td class="cdu"> - 3. Realiza a reserva efetuando a compra<br/>
 					 - 4. Cliente espera a aprovação<br/>
                      - 5. Robô notifica o Cliente sobre o pagamento aprovado e informações do voo<br/>
-    <td class="cdu"> - 6. Sistema confirma a reserva<br/>
-					 - 7. Sistema adiciona o Cliente à lista de passageiros
+					 - 6. Robô notifica o Cliente sobre as informações do voo<br/> </td>
+    <td class="cdu"> - 7. Sistema confirma a reserva<br/>
+					 - 8. Sistema adiciona o Cliente à lista de passageiros<br/>
     </td>
   </tr>
 
   <tr>
-    <td class="cdu"> - 8. Cliente verifica a reserva</td>
-					 - 9. Atendente Realiza o Check-in do Cliente
-    <td class="cdu"> - 10. Sistema verifica se o Cliente está na lista de passageiros<br/>
+    <td class="cdu"> - 9. Cliente verifica a reserva<br/>
+					 - 10. Atendente Realiza o Check-in do Cliente </td><br/>
+    <td class="cdu"> - 11. Sistema verifica se o Cliente está na lista de passageiros<br/>
     </td>
   </tr>
 
   <tr>
-    <td class="cdu"><b> - 11. Atendente conclui o Check-in emitindo QR Code</b></td>
-						- 12. Atendente pesa a bagagem do Cliente
-						- 13. Cliente é recepcionado pela Tripulação
-						- 14. Tripulação realiza o voo para os Clientes
+    <td class="cdu"> - 12. Atendente conclui o Check-in emitindo QR Code<br/>
+						- 13. Atendente pesa a bagagem do Cliente<br/>
+						- 14. Cliente é recepcionado pela Tripulação<br/>
+						- 15. Tripulação realiza o voo para os Clientes </td><br/>
     <td class="cdu"> -  - <br/>
     </td>
   </tr>
