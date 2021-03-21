@@ -15,6 +15,12 @@
 <h2>📄 Lista de Processos</h2>
 
 <table class="cdu">
+
+  <tr>
+    <th class="cdu"><b>⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀</b></th>
+    <th class="cdu"><b>⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀</b></th>
+  </tr>
+
   <tr>
     <th class="cdu"><b>Atores</b></th>
     <th class="cdu"><b>Ações</b></th>
@@ -53,6 +59,12 @@
 <h2>📘 Dicionário</h2>
 
 <table class="cdu">
+
+  <tr>
+    <th class="cdu"><b>⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀</b></th>
+    <th class="cdu"><b>⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀</b></th>
+  </tr>
+
   <tr>
     <th class="cdu"><b>Atores</b></th>
     <th class="cdu"><b>Descrição</b></th>
@@ -84,6 +96,12 @@
 </table>
 
 <table class="cdu">
+
+  <tr>
+    <th class="cdu"><b>⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀</b></th>
+    <th class="cdu"><b>⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀</b></th>
+  </tr>
+
   <tr>
     <th class="cdu"><b>Processo</b></th>
     <th class="cdu"><b>Descrição</b></th>
@@ -177,6 +195,12 @@
 <h2>Caso de Uso - Visão Cliente </h2>
 
 <table class="cdu">
+
+  <tr>
+    <th class="cdu"><b>⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀</b></th>
+    <th class="cdu"><b>⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀</b></th>
+  </tr>
+
   <tr>
     <th class="cdu"><b>Identificador</b></th>
     <th class="cdu"><b>BBA-C0001</b></th>
@@ -240,6 +264,12 @@
 <h2>Fluxo Principal - Visão Cliente </h2>
 
 <table class="cdu">
+
+  <tr>
+    <th class="cdu"><b>⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀</b></th>
+    <th class="cdu"><b>⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀</b></th>
+  </tr>
+
   <tr>
     <th class="cdu"><b>Ações do Ator</b></th>
     <th class="cdu"><b>Ações do Sistema</b></th>
@@ -274,16 +304,23 @@
 						- 14. Cliente é recepcionado pela Tripulação<br/>
 						- 15. Tripulação realiza o voo para os Clientes </td><br/>
     <td class="cdu">	- 16. Sistema verifica se o passageiro viajou <br/>
-						- 17. Sistema atualiza as informações da reserva.<br/>
+						- 17. Sistema atualiza as informações da reserva<br/>
     </td>
   </tr>
 </table>
 
-<h2>Fluxo Alternativo - Visão Cliente </h2>
+<h2>Fluxo Alternativo - Visão Cliente</h2>
 
 <table class="cdu">
+
+  <tr>
+    <th class="cdu"><b>⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀</b></th>
+    <th class="cdu"><b>⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀</b></th>
+  </tr>
+
   <tr>
     <th class="cdu"><b>Fluxo Alternativo - Passo 2 - Tempo Expirado</b></th>
+    <td class="cdu"> <br/>
   </tr>
 
   <tr>
@@ -306,8 +343,15 @@
 </table>
 
 <table class="cdu">
+
+  <tr>
+    <th class="cdu"><b>⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀</b></th>
+    <th class="cdu"><b>⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀</b></th>
+  </tr>
+
   <tr>
     <th class="cdu"><b>Fluxo Alternativo - Passo 5 - Pagamento Recusado</b></th>
+    <td class="cdu"> <br/>
   </tr>
 
   <tr>
@@ -325,8 +369,15 @@
 </table>
 
 <table class="cdu">
+
+  <tr>
+    <th class="cdu"><b>⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀</b></th>
+    <th class="cdu"><b>⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀</b></th>
+  </tr>
+
   <tr>
     <th class="cdu"><b>Fluxo Alternativo - Passo 9 - Cancelar Reserva</b></th>
+    <td class="cdu">	-  <br/>
   </tr>
 
   <tr>
