@@ -392,3 +392,29 @@
     </td>
   </tr>
 </table>
+
+<table class="cdu">
+
+  <tr>
+    <th class="cdu"><b>⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀ </b></th>
+    <th class="cdu"><b>⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀ ⠀⠀⠀</b></th>
+  </tr>
+
+  <tr>
+    <th class="cdu"><b>Ações do Ator</b></th>
+    <th class="cdu"><b>Ações do Sistema</b></th>
+  </tr>
+
+  <tr>
+    <td class="cdu"> - </td>
+    <td class="cdu"> - 11.1. Sistema não encontra Cliente na lista<br/>
+    </td>
+  </tr>
+
+  <tr>
+    <td class="cdu">11.2. Cliente volta para o primeiro passo e compra a passagem</td>
+    <td class="cdu"> - </b>
+    </td>
+  </tr>
+
+</table>
