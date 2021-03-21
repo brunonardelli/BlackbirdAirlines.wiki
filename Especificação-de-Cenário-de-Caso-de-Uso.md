@@ -49,6 +49,8 @@
   </tr>
 </table>
 
+<h2>Dicionário</h2>
+
 <table class="cdu">
   <tr>
     <th class="cdu"><b>Atores</b></th>
