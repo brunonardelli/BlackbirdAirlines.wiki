@@ -236,6 +236,7 @@
     </td>
   </tr>
 
+<h2>Fluxo Principal - Visão Cliente </h2>
 <table class="cdu">
   <tr>
     <th class="cdu"><b>Ações do Ator</b></th>
@@ -258,16 +259,18 @@
   </tr>
 
   <tr>
-    <td class="cdu"><b>Atendente</b></td>
-    <td class="cdu"> - Realizar Check-in<br/>
-                     - Pesar bagagem<br/>
+    <td class="cdu"> - 8. Cliente verifica a reserva</td>
+					 - 9. Atendente Realiza o Check-in do Cliente
+    <td class="cdu"> - 10. Sistema verifica se o Cliente está na lista de passageiros<br/>
     </td>
   </tr>
 
   <tr>
-    <td class="cdu"><b>Tripulação</b></td>
-    <td class="cdu"> - Recepcionar passageiros<br/>
-                     - Realizar Voo<br/>
+    <td class="cdu"><b> - 11. Atendente conclui o Check-in emitindo QR Code</b></td>
+						- 12. Atendente pesa a bagagem do Cliente
+						- 13. Cliente é recepcionado pela Tripulação
+						- 14. Tripulação realiza o voo para os Clientes
+    <td class="cdu"> -  - <br/>
     </td>
   </tr>
 </table>
