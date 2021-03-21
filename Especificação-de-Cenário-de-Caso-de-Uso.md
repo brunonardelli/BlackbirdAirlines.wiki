@@ -323,3 +323,21 @@
     </td>
   </tr>
 </table>
+
+<table class="cdu">
+  <tr>
+    <th class="cdu"><b>Fluxo Alternativo - Passo 9 - Cancelar Reserva</b></th>
+  </tr>
+
+  <tr>
+    <td class="cdu">Ações do Ator</td>
+    <td class="cdu"> Ações do Sistema<br/>
+    </td>
+  </tr>
+
+  <tr>
+    <td class="cdu"> - 9.1. Cliente cancela a reserva  <br/>
+    <td class="cdu"> - 9.2. Sistema remove o Cliente da lista de passageiros
+    </td>
+  </tr>
+</table>
