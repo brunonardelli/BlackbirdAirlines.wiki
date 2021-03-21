@@ -9,3 +9,42 @@
 - <b>RN7:</b> O bilhete/QR Code será emitido após o check-in.
 - <b>RN8:</b> Não haverá taxas extras se a bagagem respeitar o limite de  23 kg.
 - <b>RN9:</b> O reembolso possui uma taxa de acordo com a tarifa dos bilhetes.
+<br/><br/>
+
+<h3>Lista de Processos</h3>
+
+<table class="cdu">
+  <tr>
+    <th class="cdu"><b>Atores</b></th>
+    <th class="cdu"><b>Ações</b></th>
+  </tr>
+
+  <tr>
+    <td class="cdu"><b>Cliente</b></td>
+    <td class="cdu"> - Buscar programação de voo<br/>
+                     - Realizar reserva<br/>
+                     - Verificar reserva<br/>
+    </td>
+  </tr>
+
+  <tr>
+    <td class="cdu"><b>Robô</b></td>
+    <td class="cdu"> - Analisar Pagamento<br/>
+                     - Notificar sobre o voo<br/>
+    </td>
+  </tr>
+
+  <tr>
+    <td class="cdu"><b>Atendente</b></td>
+    <td class="cdu"> - Realizar Check-in<br/>
+                     - Pesar bagagem<br/>
+    </td>
+  </tr>
+
+  <tr>
+    <td class="cdu"><b>Tripulação</b></td>
+    <td class="cdu"> - Recepcionar passageiros<br/>
+                     - Realizar Voo<br/>
+    </td>
+  </tr>
+</table>
