@@ -390,6 +390,10 @@
 </table>
 
 <table class="cdu">
+  <tr>
+    <th class="cdu"><b>Fluxo Alternativo - Passo 11 - Não está na Lista</b></th>
+    <th class="cdu"><b>⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀ ⠀⠀⠀</b></th>
+  </tr>
 
   <tr>
     <th class="cdu"><b>Ações do Ator</b></th>
