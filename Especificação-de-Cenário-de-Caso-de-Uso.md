@@ -278,3 +278,48 @@
     </td>
   </tr>
 </table>
+
+<h2>Fluxo Alternativo - Visão Cliente </h2>
+
+<table class="cdu">
+  <tr>
+    <th class="cdu"><b>Fluxo Alternativo - Passo 2 - Tempo Expirado</b></th>
+  </tr>
+
+  <tr>
+    <td class="cdu">Ações do Ator</td>
+    <td class="cdu"> Ações do Sistema<br/>
+    </td>
+  </tr>
+
+  <tr>
+    <td class="cdu"> -  <br/>
+    <td class="cdu"> - 2.1. Expira os 10 minutos e tem de atualizar a página<br/>
+    </td>
+  </tr>
+
+  <tr>
+    <td class="cdu"> - 2.2. Cliente atualiza a página<br/>
+    <td class="cdu"> - <br/>
+    </td>
+  </tr>
+</table>
+
+<table class="cdu">
+  <tr>
+    <th class="cdu"><b>Fluxo Alternativo - Passo 5 - Pagamento Recusado</b></th>
+  </tr>
+
+  <tr>
+    <td class="cdu">Ações do Ator</td>
+    <td class="cdu"> Ações do Sistema<br/>
+    </td>
+  </tr>
+
+  <tr>
+    <td class="cdu"> - 5.1. Robô notifica ao Cliente que o pagamento foi recusado  <br/>
+					 - 5.2. Cliente volta para o Passo 3 <br/>
+    <td class="cdu"> - 
+    </td>
+  </tr>
+</table>
