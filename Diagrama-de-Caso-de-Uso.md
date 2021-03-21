@@ -1,4 +1,4 @@
-<h2>Diagrama de Caso de Uso</h2>
+<h2>Caso de Uso</h2>
 
 <table class="cdu">
   <tr>
