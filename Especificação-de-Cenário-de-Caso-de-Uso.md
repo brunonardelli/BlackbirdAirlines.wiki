@@ -236,4 +236,38 @@
     </td>
   </tr>
 
+<table class="cdu">
+  <tr>
+    <th class="cdu"><b>Ações do Ator</b></th>
+    <th class="cdu"><b>Ações do Sistema</b></th>
+  </tr>
+
+  <tr>
+    <td class="cdu">1. Busca programação do voo</td>
+    <td class="cdu"> 2. Sistema busca e exibe os voos disponíveis para o Cliente<br/>
+    </td>
+  </tr>
+
+  <tr>
+    <td class="cdu"> - 3. Realiza a reserva efetuando a compra</td>
+					 - 4. Cliente espera a aprovação<br/>
+                     - 5. Robô notifica o Cliente sobre o pagamento aprovado e informações do voo<br/>
+    <td class="cdu"> - 6. Sistema confirma a reserva<br/>
+					 - 7. Sistema adiciona o Cliente à lista de passageiros
+    </td>
+  </tr>
+
+  <tr>
+    <td class="cdu"><b>Atendente</b></td>
+    <td class="cdu"> - Realizar Check-in<br/>
+                     - Pesar bagagem<br/>
+    </td>
+  </tr>
+
+  <tr>
+    <td class="cdu"><b>Tripulação</b></td>
+    <td class="cdu"> - Recepcionar passageiros<br/>
+                     - Realizar Voo<br/>
+    </td>
+  </tr>
 </table>
