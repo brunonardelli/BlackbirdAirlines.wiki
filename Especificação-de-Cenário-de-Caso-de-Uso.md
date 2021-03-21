@@ -11,7 +11,7 @@
 - <b>RN9:</b> O reembolso possui uma taxa de acordo com a tarifa dos bilhetes.
 <br/><br/>
 
-<h2>📑Lista de Processos</h2>
+<h2>📄Lista de Processos</h2>
 
 <table class="cdu">
   <tr>
