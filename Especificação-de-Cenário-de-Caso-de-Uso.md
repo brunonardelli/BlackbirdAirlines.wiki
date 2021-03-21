@@ -48,7 +48,7 @@
     </td>
   </tr>
 </table>
-
+<br>
 <h2>Dicionário</h2>
 
 <table class="cdu">
