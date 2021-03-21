@@ -68,6 +68,8 @@ BlackBird Airlines
   </tr>
 </table>
 
+![](https://github.com/bruno-nard/BlackbirdAirlines/blob/main/Wiki_Images/CasoDeUso.png)
+
 <h2>⚠️ Fluxo Principal</h2>
 
 <table class="fp">
