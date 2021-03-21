@@ -2,6 +2,9 @@
 <h3>Contexto</h3>
 Blackbird Airlines é uma companhia aérea que visa o conforto de seus clientes, nós disponibilizamos para os nossos clientes toda a segurança e conforto que começa a partir da compra de seu assento até a chegada em seu destino. Nossos funcionários são altamente capacitados para atende-los e tornar a viagem segura e confortável. Nosso sistema de reservas conta com um sistema altamente seguro, automático e tecnológico. Contamos também com atendimento 24/7 através de nossos chatbots.
 <br>
+
+***
+
 <h3>Cliente</h3>
 
 - Solicitar Reserva
@@ -32,6 +35,8 @@ Blackbird Airlines é uma companhia aérea que visa o conforto de seus clientes,
 - Aterrissar no Destino
 
 ![](https://github.com/bruno-nard/BlackbirdAirlines/blob/main/Wiki_Images/ModeloNegocio.JPG)
+
+***
 
 <h2> Fluxo Principal</h2>
 
