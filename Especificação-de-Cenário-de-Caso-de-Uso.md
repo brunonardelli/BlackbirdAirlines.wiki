@@ -563,3 +563,67 @@
     <th class="cdu"><b>⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀ ⠀⠀⠀</b></th>
   </tr>
 </table>
+
+<h2>Caso de Uso - Visão Robô </h2>
+
+<table class="cdu">
+  <tr>
+    <th class="cdu"><b>Identificador</b></th>
+    <th class="cdu"><b>BBA-R0001</b></th>
+  </tr>
+
+  <tr>
+    <td class="cdu"><b>Nome</b></td>
+    <td class="cdu"> - Analisar dados<br/>
+    </td>
+  </tr>
+
+  <tr>
+    <td class="cdu"><b>Atores</b></td>
+    <td class="cdu"> - Robô <br/>
+    </td>
+  </tr>
+
+  <tr>
+    <td class="cdu"><b>Sumário</b></td>
+    <td class="cdu"> - Analisar pagamentos e notificar sobre o voo <br/>
+    </td>
+  </tr>
+
+  <tr>
+    <td class="cdu"><b>Complexidade</b></td>
+    <td class="cdu"> - Simples<br/>
+    </td>
+  </tr>
+  
+  <tr>
+    <td class="cdu"><b>Regras de Negócio</b></td>
+    <td class="cdu"> - RN4, RN5<br/>
+    </td>
+  </tr>
+  
+  <tr>
+    <td class="cdu"><b>Pré-Condições</b></td>
+    <td class="cdu"> - Dados do cliente atualizados<br/>
+    </td>
+  </tr>
+  
+   <tr>
+    <td class="cdu"><b>Pós-Condições</b></td>
+    <td class="cdu"> - Aprovação da reserva e notifica tripulação e cliente sobre o voo<br/>
+    </td>
+  </tr>
+  
+  <tr>
+    <td class="cdu"><b>Pontos de Inclusão</b></td>
+    <td class="cdu"> - Confirmar reserva<br/>
+    </td>
+  </tr>
+  
+  <tr>
+    <td class="cdu"><b>Pontos de Extensão</b></td>
+    <td class="cdu"> - Não há<br/>
+    </td>
+  </tr>
+
+</table>
