@@ -746,7 +746,7 @@
   </tr>
 </table>
 
-<h2>Flluxo Alternativo - Visão Tripulação </h2>
+<h2>Fluxo Alternativo - Visão Atendente </h2>
 
 <table class="cdu">
   <tr>
