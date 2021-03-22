@@ -15,6 +15,7 @@
 ***
 
 <br/>
+<h2> Breno Pinho
 <h2>Caso de Uso - Visão Cliente 🧑</h2>
 
 <table class="cdu">
@@ -254,6 +255,7 @@
 ***
 
 <br/>
+<h2> André Schumann
 <h2>Caso de Uso - Visão Tripulação 👨‍✈️</h2>
 
 <table class="cdu">
@@ -400,6 +402,7 @@
 ***
 
 <br/>
+<h2> Felipe Castro
 <h2>Caso de Uso - Visão Robô 🤖</h2>
 
 <table class="cdu">
@@ -520,6 +523,7 @@
 ***
 
 <br/>
+<h2> Bruno Nardelli
 <h2> Caso de Uso - Visão Atendente 👩‍💼</h2>
 
 <table class="cdu">
