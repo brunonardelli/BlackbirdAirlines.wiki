@@ -403,6 +403,7 @@
     <th class="cdu"><b>⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀ ⠀⠀⠀</b></th>
   </tr>
 </table>
+
 <h4>Fluxo Alternativo - Passo 13 - Excesso de Bagagem<h4>
 <table class="cdu">
     <th class="cdu"><b>Ações do Ator</b></th>
@@ -427,6 +428,7 @@
   </tr>
 
 </table>
+
 <h2>Caso de Uso - Visão Tripulação </h2>
 
 <table class="cdu">
