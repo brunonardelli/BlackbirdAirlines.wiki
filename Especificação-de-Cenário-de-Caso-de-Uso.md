@@ -86,11 +86,9 @@
   </tr>
 </table>
 
-
 <h2>Fluxo Principal - Visão Cliente </h2>
 
 <table class="cdu">
-
   <tr>
     <th class="cdu"><b>Ações do Ator</b></th>
     <th class="cdu"><b>Ações do Sistema</b></th>
@@ -659,8 +657,8 @@
   </tr>
 
   <tr>
-    <td class="cdu"> - 8.2. Atendente cobra a taxa de excesso de peso ao Cliente </td>
-    <td class="cdu"> -  <br/>
+    <td class="cdu"> - 8.2. Atendente cobra a taxa de excesso de peso ao Cliente</td>
+    <td class="cdu"> - 8.3. Sistema continua a partir do passo 6<br/>
     </td>
   </tr>
     <th class="cdu"><b>⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀ </b></th>
