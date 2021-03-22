@@ -447,5 +447,68 @@
   </tr>
 
 </table>
+<h2>Caso de Uso - Visão Tripulação </h2>
+
+<table class="cdu">
+  <tr>
+    <th class="cdu"><b>Identificador</b></th>
+    <th class="cdu"><b>BBA-T0001</b></th>
+  </tr>
+
+  <tr>
+    <td class="cdu"><b>Nome</b></td>
+    <td class="cdu"> - Realizar o voo<br/>
+    </td>
+  </tr>
+
+  <tr>
+    <td class="cdu"><b>Atores</b></td>
+    <td class="cdu"> - Tripulação(principal), Cliente, Robô<br/>
+    </td>
+  </tr>
+
+  <tr>
+    <td class="cdu"><b>Sumário</b></td>
+    <td class="cdu"> - Levar os clientes ao destino <br/>
+    </td>
+  </tr>
+
+  <tr>
+    <td class="cdu"><b>Complexidade</b></td>
+    <td class="cdu"> - Média<br/>
+    </td>
+  </tr>
+  
+  <tr>
+    <td class="cdu"><b>Regras de Negócio</b></td>
+    <td class="cdu"> - RN10<br/>
+    </td>
+  </tr>
+  
+  <tr>
+    <td class="cdu"><b>Pré-Condições</b></td>
+    <td class="cdu"> - Receber passageiros e documentos em ordem<br/>
+    </td>
+  </tr>
+  
+   <tr>
+    <td class="cdu"><b>Pós-Condições</b></td>
+    <td class="cdu"> - Realizar voo<br/>
+    </td>
+  </tr>
+  
+  <tr>
+    <td class="cdu"><b>Pontos de Inclusão</b></td>
+    <td class="cdu"> - Não há. <br/>
+    </td>
+  </tr>
+  
+  <tr>
+    <td class="cdu"><b>Pontos de Extensão</b></td>
+    <td class="cdu"> - Voos longos recebem serviço de bordo<br/>
+    </td>
+  </tr>
+
+</table>
 
 <h2>Fluxo Principal - Visão Tripulante </h2>
