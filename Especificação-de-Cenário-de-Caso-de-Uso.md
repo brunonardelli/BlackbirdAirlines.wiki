@@ -12,6 +12,7 @@
 - <b>RN10:</b> Os tripulantes verificam os documentos do passageiro antes de embarcar na aeronave.
 <br/><br/>
 
+***
 
 <h2>Caso de Uso - Visão Cliente </h2>
 
@@ -82,6 +83,8 @@
     <th class="cdu"><b>⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀ ⠀⠀⠀</b></th>
   </tr>
 </table>
+
+
 
 <h2>Fluxo Principal - Visão Cliente </h2>
 
@@ -246,6 +249,8 @@
 
 </table>
 
+***
+
 <h2>Caso de Uso - Visão Tripulação </h2>
 
 <table class="cdu">
@@ -388,6 +393,8 @@
   </tr>
 </table>
 
+***
+
 <h2>Caso de Uso - Visão Robô </h2>
 
 <table class="cdu">
@@ -503,6 +510,8 @@
     <th class="cdu"><b>⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀ ⠀⠀⠀</b></th>
   </tr>
 </table>
+
+***
 
 <h2> Caso de Uso - Visão Atendente </h2>
 
