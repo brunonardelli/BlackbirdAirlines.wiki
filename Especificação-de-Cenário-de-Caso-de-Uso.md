@@ -777,3 +777,22 @@
   </tr>
 
 </table>
+
+<h4>Fluxo Alternativo - Passo 4 - Dado não encontrado </h4>
+
+<table class="cdu">
+  <tr>
+    <td class="cdu"><b>Ações do Atendente</b></td>
+    <td class="cdu"> - <b>Ações do Sistema</b<br/>
+    </td>
+  </tr>
+
+  <tr>
+    <td class="cdu"> - </td>
+    <td class="cdu"> - 4.1. Sistema não encontra dados na Lista de Passageiros <br/>
+					 - 4.2. Sistema informa ao atendente que os dados foram negados 
+    </td>
+  </tr>
+    <th class="cdu"><b>⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀ </b></th>
+    <th class="cdu"><b>⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀ ⠀⠀⠀</b></th>
+</table>
