@@ -284,7 +284,7 @@
 
   <tr>
     <td class="cdu"><b>Complexidade</b></td>
-    <td class="cdu"> - Média<br/>
+    <td class="cdu"> - Simples<br/>
     </td>
   </tr>
   
