@@ -60,4 +60,10 @@ Blackbird Airlines é uma companhia aérea que visa o conforto de seus clientes,
     <td class="fp">9. Atendente faz o check-in do Cliente</td>
     <td class="fp">10. Sistema gera ticket em QR Code</td>
   </tr>
+
+  <tr>
+    <th class="cdu"><b>⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀ </b></th>
+    <th class="cdu"><b>⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀ ⠀⠀⠀</b></th>
+  </tr>
+
 </table>
