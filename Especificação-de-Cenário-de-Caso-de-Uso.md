@@ -745,3 +745,35 @@
     <th class="cdu"><b>⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀ ⠀⠀⠀</b></th>
   </tr>
 </table>
+
+<h2>Flluxo Alternativo - Visão Tripulação </h2>
+
+<table class="cdu">
+  <tr>
+    <td class="cdu"><b>Ações do Atendente</b></td>
+    <td class="cdu"> - <b>Ações do Sistema</b<br/>
+    </td>
+  </tr>
+
+  <tr>
+    <td class="cdu"> - </td>
+    <td class="cdu"> - 1. Fornece dados do Cliente e do voo ao Atendente <br/>
+    </td>
+  </tr>
+
+  <tr>
+    <td class="cdu"> - 2. Realiza o check-in do cliente <br/>
+					 - 3. Analisa dados do cliente(nome completo, data de nascimento, RG/CPF) <br/> </td>
+    <td class="cdu"> - 4. Informa ao atendente que os dados estão aprovados <br/>
+					 - 5. Sistema gera um QR Code para o Cliente <br/>
+    </td>
+  </tr>
+
+  <tr>
+    <td class="cdu"> - 6. Atendente conclui o Check-in emitindo QR Code para o cliente <br/>
+					 - 7. Pegar bagagem para testar o limite de peso <br/> </td>
+    <td class="cdu"> - 8. Informa que a bagagem está dentro do peso permitido <br/>
+    </td>
+  </tr>
+
+</table>
