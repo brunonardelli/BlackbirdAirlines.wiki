@@ -746,7 +746,7 @@
   </tr>
 </table>
 
-<h2>Fluxo Alternativo - Visão Atendente </h2>
+<h2>Fluxo Principal- Visão Atendente </h2>
 
 <table class="cdu">
   <tr>
@@ -778,6 +778,7 @@
 
 </table>
 
+<h2>Fluxo Alternativo - Visão Atendente </h2>
 <h4>Fluxo Alternativo - Passo 4 - Dado não encontrado </h4>
 
 <table class="cdu">
