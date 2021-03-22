@@ -309,12 +309,8 @@
 
 <h2>Fluxo Alternativo - Visão Cliente</h2>
 
+<h4>Fluxo Alternativo - Passo 2 - Tempo Expirado<h4>
 <table class="cdu">
-
-  <tr>
-    <th class="cdu"><b>Fluxo Alternativo - Passo 2 - Tempo Expirado</b></th>
-    <td class="cdu"> <br/>
-  </tr>
 
   <tr>
     <td class="cdu">Ações do Ator</td>
@@ -339,12 +335,9 @@
   </tr>
 </table>
 
-<table class="cdu">
+<h4>Fluxo Alternativo - Passo 5 - Pagamento Recusado<h4>
 
-  <tr>
-    <th class="cdu"><b>Fluxo Alternativo - Passo 5 - Pagamento Recusado</b></th>
-    <td class="cdu"> <br/>
-  </tr>
+<table class="cdu">
 
   <tr>
     <td class="cdu">Ações do Ator</td>
@@ -365,12 +358,9 @@
   </tr>
 </table>
 
-<table class="cdu">
+<h4>Fluxo Alternativo - Passo 9 - Cancelar Reserva<h4>
 
-  <tr>
-    <th class="cdu"><b>Fluxo Alternativo - Passo 9 - Cancelar Reserva</b></th>
-    <td class="cdu">	-  <br/>
-  </tr>
+<table class="cdu">
 
   <tr>
     <td class="cdu">Ações do Ator</td>
@@ -389,12 +379,9 @@
   </tr>
 </table>
 
-<table class="cdu">
-  <tr>
-    <th class="cdu"><b>Fluxo Alternativo - Passo 11 - Não está na Lista</b></th>
-    <th class="cdu"><b>⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀ ⠀⠀⠀</b></th>
-  </tr>
+<h4>Fluxo Alternativo - Passo 11 - Não está na Lista<h4>
 
+<table class="cdu">
   <tr>
     <th class="cdu"><b>Ações do Ator</b></th>
     <th class="cdu"><b>Ações do Sistema</b></th>
@@ -416,15 +403,8 @@
     <th class="cdu"><b>⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀ ⠀⠀⠀</b></th>
   </tr>
 </table>
-
+<h4>Fluxo Alternativo - Passo 13 - Excesso de Bagagem<h4>
 <table class="cdu">
-
-  <tr>
-    <th class="cdu"><b>Fluxo Alternativo - Passo 13 - Excesso de Bagagem</b></th>
-    <th class="cdu"><b>⠀</b></th>
-  </tr>
-  
-  <tr>
     <th class="cdu"><b>Ações do Ator</b></th>
     <th class="cdu"><b>Ações do Sistema</b></th>
   </tr>
