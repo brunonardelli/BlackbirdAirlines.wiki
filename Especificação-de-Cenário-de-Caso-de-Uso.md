@@ -516,3 +516,26 @@
     <th class="cdu"><b>⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀ ⠀⠀⠀</b></th>
   </tr>
 </table>
+
+<h4> Fluxo Alternativo - Passo 3 -  Visão tripulação
+
+<table class="cdu">
+
+  <tr>
+    <th class="cdu"><b>Ações do Ator</b></th>
+    <th class="cdu"><b>Ações do Sistema</b></th>
+  </tr>
+
+  <tr>
+    <td class="cdu"> - <br/>
+    <td class="cdu"> - 3.1 Sistema encontra falha na leitura do QR Code<br/>
+    </td>
+  </tr>
+
+  <tr>
+    <td class="cdu"> - 3.2 Cliente é barrado de entrar no avião<br/> </td>
+    <td class="cdu"> - <br/>
+    </td>
+  </tr>
+
+</table>
