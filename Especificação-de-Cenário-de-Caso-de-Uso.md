@@ -632,3 +632,27 @@
   </tr>
 
 </table>
+
+<h2> Caso de Uso - Visão Robô </h2>
+
+<table class="cdu">
+
+  <tr>
+    <th class="cdu"><b>Ações do Ator</b></th>
+    <th class="cdu"><b>Ações do Sistema</b></th>
+  </tr>
+
+  <tr>
+    <td class="cdu"> - 1. Cliente realiza reserva efetuando compra<br/>
+					 - 2. Robô analisa o pagamento e notifica aprovação<br/>
+					 - 3. Robô envia informações sobre o voo ao Cliente<br/>
+					 - 4. Robô confirma reserva do Cliente<br/> </td>
+    <td class="cdu"> - 5. Sistema adiciona o Cliente à lista de passageiros<br/>
+					 - 6. Sistema notifica Tripulação sobre o voo<br/>
+    </td>
+  </tr>
+  <tr>
+    <th class="cdu"><b>⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀ </b></th>
+    <th class="cdu"><b>⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀ ⠀⠀⠀</b></th>
+  </tr>
+</table>
