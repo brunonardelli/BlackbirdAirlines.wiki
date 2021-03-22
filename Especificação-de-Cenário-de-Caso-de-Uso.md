@@ -656,3 +656,21 @@
     <th class="cdu"><b>⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀ ⠀⠀⠀</b></th>
   </tr>
 </table>
+
+<h4> Fluxo Alternativo - Passo 2 - Falha no pagamento
+
+<table class="cdu">
+
+  <tr>
+    <th class="cdu"><b>Ações do Ator</b></th>
+    <th class="cdu"><b>Ações do Sistema</b></th>
+  </tr>
+
+  <tr>
+    <td class="cdu"> - 2.1 Robô encontra erro no pagamento <br/>
+					 - 2.2 Robô notifica ao Cliente que o pagamento foi recusado <br/> </td>
+    <td class="cdu"> - <br/> </td>
+    </td>
+  </tr>
+
+</table>
