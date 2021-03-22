@@ -196,8 +196,9 @@
 <table class="cdu">
 
   <tr>
-    <th class="cdu"><b>Identificador</b></th>
-    <th class="cdu"><b>BBA-C0001</b></th>
+    <td class="cdu"><b>Identificador</b></td>
+    <td class="cdu"> - BBA-C0001<br/>
+    </td>
   </tr>
 
   <tr>
@@ -426,9 +427,10 @@
 <h2>Caso de Uso - Visão Tripulação </h2>
 
 <table class="cdu">
-  <tr>
-    <th class="cdu"><b>Identificador</b></th>
-    <th class="cdu"><b>BBA-T0001</b></th>
+ <tr>
+    <td class="cdu"><b>Identificador</b></td>
+    <td class="cdu"> - BBA-T0001<br/>
+    </td>
   </tr>
 
   <tr>
@@ -567,9 +569,10 @@
 <h2>Caso de Uso - Visão Robô </h2>
 
 <table class="cdu">
-  <tr>
-    <th class="cdu"><b>Identificador</b></th>
-    <th class="cdu"><b>BBA-R0001</b></th>
+ <tr>
+    <td class="cdu"><b>Identificador</b></td>
+    <td class="cdu"> - BBA-R0001<br/>
+    </td>
   </tr>
 
   <tr>
@@ -682,11 +685,11 @@
 <h2> Caso de Uso - Visão Atendente </h2>
 
 <table class="cdu">
-  <tr>
-    <th class="cdu"><b>Identificador</b></th>
-    <th class="cdu"><b>BBA-A0001</b></th>
+ <tr>
+    <td class="cdu"><b>Identificador</b></td>
+    <td class="cdu"> - BBA-A0001<br/>
+    </td>
   </tr>
-
   <tr>
     <td class="cdu"><b>Nome</b></td>
     <td class="cdu"> - Verificar passageiros<br/>
