@@ -689,7 +689,7 @@
 
   <tr>
     <td class="cdu"><b>Nome</b></td>
-    <td class="cdu"> - PVerificar passageiros<br/>
+    <td class="cdu"> - Verificar passageiros<br/>
     </td>
   </tr>
 
