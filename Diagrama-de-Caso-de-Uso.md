@@ -1,7 +1,3 @@
-<h2>📑 Caso de Uso</h2>
-
-![](https://github.com/bruno-nard/BlackbirdAirlines/blob/main/Wiki_Images/CasoDeUso.png)
-
 <h2>📄 Lista de Processos</h2>
 
 <table class="cdu">
@@ -45,6 +41,10 @@
   </tr>
 </table>
 <br>
+
+<h2>📑 Caso de Uso</h2>
+
+![](https://github.com/bruno-nard/BlackbirdAirlines/blob/main/Wiki_Images/CasoDeUso.png)
 
 <h2>📘 Dicionário</h2>
 
