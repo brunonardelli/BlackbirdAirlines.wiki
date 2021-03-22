@@ -517,7 +517,7 @@
   </tr>
 </table>
 
-<h4> Fluxo Alternativo - Passo 3 -  Visão tripulação
+<h4> Fluxo Alternativo - Passo 3 Falha QR code-  Visão tripulação
 
 <table class="cdu">
 
@@ -541,4 +541,21 @@
     <th class="cdu"><b>⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀ </b></th>
     <th class="cdu"><b>⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀ ⠀⠀⠀</b></th>
   </tr>
+</table>
+
+<h4> Fluxo Alternativo - Passo 4 Voo longo-  Visão tripulação
+
+<table class="cdu">
+
+  <tr>
+    <th class="cdu"><b>Ações do Ator</b></th>
+    <th class="cdu"><b>Ações do Sistema</b></th>
+  </tr>
+
+  <tr>
+    <td class="cdu"> - Tripulação realiza Serviço de bordo para os clientes <br/>
+    <td class="cdu"> - <br/>
+    </td>
+  </tr>
+
 </table>
