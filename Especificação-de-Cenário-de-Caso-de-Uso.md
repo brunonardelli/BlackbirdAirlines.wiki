@@ -673,6 +673,75 @@
     <td class="cdu"> - <br/> </td>
     </td>
   </tr>
+  <tr>
     <th class="cdu"><b>⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀ </b></th>
     <th class="cdu"><b>⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀ ⠀⠀⠀</b></th>
+  </tr>
+</table>
+
+<h2> Caso de Uso - Visão Atendente </h2>
+
+<table class="cdu">
+  <tr>
+    <th class="cdu"><b>Identificador</b></th>
+    <th class="cdu"><b>BBA-A0001</b></th>
+  </tr>
+
+  <tr>
+    <td class="cdu"><b>Nome</b></td>
+    <td class="cdu"> - PVerificar passageiros<br/>
+    </td>
+  </tr>
+
+  <tr>
+    <td class="cdu"><b>Atores</b></td>
+    <td class="cdu"> - Atendente (principal), cliente <br/>
+    </td>
+  </tr>
+
+  <tr>
+    <td class="cdu"><b>Sumário</b></td>
+    <td class="cdu"> - Atendente verifica informações do cliente e checar bagagem<br/>
+    </td>
+  </tr>
+
+  <tr>
+    <td class="cdu"><b>Complexidade</b></td>
+    <td class="cdu"> - Média<br/>
+    </td>
+  </tr>
+  
+  <tr>
+    <td class="cdu"><b>Regras de Negócio</b></td>
+    <td class="cdu"> - RN6, RN7, RN8<br/>
+    </td>
+  </tr>
+  
+  <tr>
+    <td class="cdu"><b>Pré-Condições</b></td>
+    <td class="cdu"> - Cliente ter comprado passagem <br/>
+    </td>
+  </tr>
+  
+   <tr>
+    <td class="cdu"><b>Pós-Condições</b></td>
+    <td class="cdu"> - Atendente libera cliente para o voo<br/>
+    </td>
+  </tr>
+  
+  <tr>
+    <td class="cdu"><b>Pontos de Inclusão</b></td>
+    <td class="cdu"> - Recebe lista atualizada<br/>
+    </td>
+  </tr>
+  
+  <tr>
+    <td class="cdu"><b>Pontos de Extensão</b></td>
+    <td class="cdu"> - Bagagem fora do limite possui taxa<br/>
+    </td>
+  </tr>
+  <tr>
+    <th class="cdu"><b>⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀ </b></th>
+    <th class="cdu"><b>⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀ ⠀⠀⠀</b></th>
+  </tr>
 </table>
