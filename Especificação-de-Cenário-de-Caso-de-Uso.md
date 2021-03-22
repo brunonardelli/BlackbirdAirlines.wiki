@@ -14,7 +14,8 @@
 
 ***
 
-<h2>Caso de Uso - Visão Cliente </h2>
+<br/>
+<h2>Caso de Uso - Visão Cliente 🧑</h2>
 
 <table class="cdu">
 
@@ -248,10 +249,12 @@
   </tr>
 
 </table>
+<br/>
 
 ***
 
-<h2>Caso de Uso - Visão Tripulação </h2>
+<br/>
+<h2>Caso de Uso - Visão Tripulação 👨‍✈️</h2>
 
 <table class="cdu">
  <tr>
@@ -392,10 +395,12 @@
     <th class="cdu"><b>⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀ ⠀⠀⠀</b></th>
   </tr>
 </table>
+<br/>
 
 ***
 
-<h2>Caso de Uso - Visão Robô </h2>
+<br/>
+<h2>Caso de Uso - Visão Robô 🤖</h2>
 
 <table class="cdu">
  <tr>
@@ -510,10 +515,12 @@
     <th class="cdu"><b>⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀ ⠀⠀⠀</b></th>
   </tr>
 </table>
+<br/>
 
 ***
 
-<h2> Caso de Uso - Visão Atendente </h2>
+<br/>
+<h2> Caso de Uso - Visão Atendente 👩‍💼</h2>
 
 <table class="cdu">
  <tr>
