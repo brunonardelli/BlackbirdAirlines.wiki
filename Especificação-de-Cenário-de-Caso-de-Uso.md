@@ -87,7 +87,6 @@
 </table>
 
 
-
 <h2>Fluxo Principal - Visão Cliente </h2>
 
 <table class="cdu">
