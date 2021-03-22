@@ -795,4 +795,29 @@
   </tr>
     <th class="cdu"><b>⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀ </b></th>
     <th class="cdu"><b>⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀ ⠀⠀⠀</b></th>
+
+</table>
+
+<h4>Fluxo Alternativo - Passo 8 - Bagagem acima do peso permitido </h4>
+
+<table class="cdu">
+  <tr>
+    <td class="cdu"><b>Ações do Atendente</b></td>
+    <td class="cdu"> - <b>Ações do Sistema</b<br/>
+    </td>
+  </tr>
+
+  <tr>
+    <td class="cdu"> - </td>
+    <td class="cdu"> - 8.1. Sistema informa que a bagagem ultrapassou o peso permitido <br/>
+    </td>
+  </tr>
+
+  <tr>
+    <td class="cdu"> - 8.2. Atendente cobra a taxa de excesso de peso ao Cliente </td>
+    <td class="cdu"> -  <br/>
+    </td>
+  </tr>
+    <th class="cdu"><b>⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀ </b></th>
+    <th class="cdu"><b>⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀ ⠀⠀⠀</b></th>
 </table>
