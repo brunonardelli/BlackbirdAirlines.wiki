@@ -515,3 +515,25 @@
 </table>
 
 <h2>Fluxo Principal - Visão Tripulante </h2>
+
+<table class="cdu">
+  <tr>
+    <th class="cdu"><b>Ações do Ator</b></th>
+    <th class="cdu"><b>Ações do Sistema</b></th>
+  </tr>
+
+  <tr>
+    <td class="cdu"> - 1. Robô notifica a Tripulação sobre o voo<br/>
+					 - 2. A tripulação recepciona passageiros<br/> </td>
+    <td class="cdu"> - 3. Sistema verifica o QR Code<br/>
+    </td>
+  </tr>
+
+  <tr>
+    <td class="cdu"> - 4. Tripulação realiza o voo para os Clientes<br/> </td>
+    <td class="cdu"> - 5. Sistema verifica se o passageiro viajou<br/>
+					 - 6. Sistema atualiza as informações da reserva<br/>
+    </td>
+  </tr>
+
+</table>
