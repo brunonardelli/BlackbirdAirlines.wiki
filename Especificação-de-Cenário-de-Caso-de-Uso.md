@@ -633,7 +633,7 @@
 
 </table>
 
-<h2> Caso de Uso - Visão Robô </h2>
+<h2> Fluxo Principal - Visão Robô </h2>
 
 <table class="cdu">
 
