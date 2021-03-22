@@ -280,25 +280,24 @@
 					 - 4. Cliente espera a aprovação<br/>
                      - 5. Robô notifica o Cliente sobre o pagamento aprovado e informações do voo<br/>
 					 - 6. Robô notifica o Cliente sobre as informações do voo<br/> </td>
-    <td class="cdu"> - 7. Sistema confirma a reserva<br/>
-					 - 8. Sistema adiciona o Cliente à lista de passageiros<br/>
+    <td class="cdu"> - 7. Sistema adiciona o Cliente à lista de passageiros<br/>
     </td>
   </tr>
 
   <tr>
-    <td class="cdu"> - 9. Cliente verifica a reserva<br/>
-					 - 10. Atendente Realiza o Check-in do Cliente </td><br/>
-    <td class="cdu"> - 11. Sistema verifica se o Cliente está na lista de passageiros<br/>
+    <td class="cdu"> - 8. Cliente verifica a reserva<br/>
+					 - 9. Atendente Realiza o Check-in do Cliente </td><br/>
+    <td class="cdu"> - 10. Sistema verifica se o Cliente está na lista de passageiros<br/>
     </td>
   </tr>
 
   <tr>
-    <td class="cdu"> - 12. Atendente conclui o Check-in emitindo QR Code<br/>
-						- 13. Atendente pesa a bagagem do Cliente<br/>
-						- 14. Cliente é recepcionado pela Tripulação<br/>
-						- 15. Tripulação realiza o voo para os Clientes </td><br/>
-    <td class="cdu">	- 16. Sistema verifica se o passageiro viajou <br/>
-						- 17. Sistema atualiza as informações da reserva<br/>
+    <td class="cdu"> - 11. Atendente conclui o Check-in emitindo QR Code<br/>
+						- 12. Atendente pesa a bagagem do Cliente<br/>
+						- 13. Cliente é recepcionado pela Tripulação<br/>
+						- 14. Tripulação realiza o voo para os Clientes </td><br/>
+    <td class="cdu">	- 15. Sistema verifica se o passageiro viajou <br/>
+						- 16. Sistema atualiza as informações da reserva<br/>
     </td>
   </tr>
   <tr>
@@ -358,7 +357,7 @@
   </tr>
 </table>
 
-<h4>Fluxo Alternativo - Passo 9 - Cancelar Reserva<h4>
+<h4>Fluxo Alternativo - Passo 8 - Cancelar Reserva<h4>
 
 <table class="cdu">
 
@@ -369,8 +368,8 @@
   </tr>
 
   <tr>
-    <td class="cdu"> - 9.1. Cliente cancela a reserva  <br/>
-    <td class="cdu"> - 9.2. Sistema remove o Cliente da lista de passageiros
+    <td class="cdu"> - 8.1. Cliente cancela a reserva  <br/>
+    <td class="cdu"> - 8.2. Sistema remove o Cliente da lista de passageiros
     </td>
   </tr>
   <tr>
@@ -379,7 +378,7 @@
   </tr>
 </table>
 
-<h4>Fluxo Alternativo - Passo 11 - Não está na Lista<h4>
+<h4>Fluxo Alternativo - Passo 10 - Não está na Lista<h4>
 
 <table class="cdu">
   <tr>
@@ -389,12 +388,12 @@
 
   <tr>
     <td class="cdu"> - </td>
-    <td class="cdu"> - 11.1. Sistema não encontra Cliente na lista<br/>
+    <td class="cdu"> - 10.1. Sistema não encontra Cliente na lista<br/>
     </td>
   </tr>
 
   <tr>
-    <td class="cdu">11.2. Cliente volta para o primeiro passo e compra a passagem</td>
+    <td class="cdu">10.2. Cliente volta para o primeiro passo e compra a passagem</td>
     <td class="cdu"> - </b>
     </td>
   </tr>
@@ -404,21 +403,16 @@
   </tr>
 </table>
 
-<h4>Fluxo Alternativo - Passo 13 - Excesso de Bagagem<h4>
+<h4>Fluxo Alternativo - Passo 12 - Excesso de Bagagem<h4>
 <table class="cdu">
     <th class="cdu"><b>Ações do Ator</b></th>
     <th class="cdu"><b>Ações do Sistema</b></th>
   </tr>
 
   <tr>
-    <td class="cdu"> - </td>
-    <td class="cdu"> - 11.1. Sistema não encontra Cliente na lista<br/>
-    </td>
-  </tr>
-
-  <tr>
-    <td class="cdu">11.2. Cliente volta para o primeiro passo e compra a passagem</td>
-    <td class="cdu"> - </b>
+    <td class="cdu"> - 12.1. Atendente pesa a bagagem e ultrapassa os 23kg<br/>
+                     - 12.2. Cliente paga a taxa por excesso de peso na bagagem<br/> </td>
+    <td class="cdu"> - <br/>
     </td>
   </tr>
   
