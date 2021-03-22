@@ -656,6 +656,7 @@
     <th class="cdu"><b>⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀ ⠀⠀⠀</b></th>
   </tr>
 </table>
+<h2> Fluxo Alternativo - Visão Robô </h2>
 
 <h4> Fluxo Alternativo - Passo 2 - Falha no pagamento
 
