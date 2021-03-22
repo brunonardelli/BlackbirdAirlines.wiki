@@ -52,7 +52,7 @@
   
   <tr>
     <td class="cdu"><b>Regras de Negócio</b></td>
-    <td class="cdu"> - RN1, RN2, RN3, RN4 <br/>
+    <td class="cdu"> - RN1, RN2, RN3, RN4, RN8 <br/>
     </td>
   </tr>
   
