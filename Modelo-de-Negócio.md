@@ -34,7 +34,7 @@ Blackbird Airlines é uma companhia aérea que visa o conforto de seus clientes,
 - Realizar Serviço de Bordo
 - Aterrissar no Destino
 
-![](https://github.com/bruno-nard/BlackbirdAirlines/blob/main/Wiki_Images/ModeloNegocio.JPG)
+![](https://github.com/bruno-nard/BlackbirdAirlines/blob/main/Wiki_Images/ModeloNegocio.png)
 
 ***
 
