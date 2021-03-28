@@ -46,7 +46,7 @@
 
   <tr>
     <td class="cdu"><b>Complexidade</b></td>
-    <td class="cdu"> - Complexo <br/>
+    <td class="cdu"> - Média <br/>
     </td>
   </tr>
   
