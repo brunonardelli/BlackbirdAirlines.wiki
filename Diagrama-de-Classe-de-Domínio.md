@@ -55,7 +55,7 @@
 
 <table class="cdu">
   <tr>
-    <td class="cdu"><b>private Num.Voo::int</b></td>
+    <td class="cdu"><b>private NumVoo::int</b></td>
     <td class="cdu"> ID do voo.<br/>
     </td>
   </tr>
