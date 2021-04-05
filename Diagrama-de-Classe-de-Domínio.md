@@ -1,3 +1,5 @@
+![](https://github.com/bruno-nard/BlackbirdAirlines/blob/main/Wiki_Images/ClasseDominio.PNG)
+
 <h2>📘 Dicionário</h2>
 <h4>Ticket_QRcode</h4>
 
