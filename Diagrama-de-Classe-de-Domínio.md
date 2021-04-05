@@ -72,7 +72,7 @@
     </td>
   </tr>
   
-    <tr>
+  <tr>
     <td class="cdu"><b>private Descrição::string</b></td>
     <td class="cdu"> Informações adicionais sobre o voo, portão, classe.<br/>
     </td>
