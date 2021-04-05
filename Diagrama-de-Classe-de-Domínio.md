@@ -129,3 +129,37 @@
     <th class="cdu"><b>⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀ ⠀⠀⠀</b></th>
   </tr>
 </table>
+
+<h4>Assentos</h4>
+
+<table class="cdu">
+  <tr>
+    <td class="cdu"><b>private TipoAssento::string</b></td>
+    <td class="cdu"> Quantidade de passagens que serão compradas.<br/>
+    </td>
+  </tr>
+
+  <tr>
+    <td class="cdu"><b>private NumAssento::int</b></td>
+    <td class="cdu"> Número de assento escolhido pelo Cliente.<br/>
+    </td>
+  </tr>
+
+  <tr>
+    <td class="cdu"><b>public Vazio()</b></td>
+    <td class="cdu"> Informa quais assentos estão vazios para serem escolhidos.<br/>
+    </td>
+  </tr>
+  
+  <tr>
+    <td class="cdu"><b>public Ocupado()</b></td>
+    <td class="cdu"> Informa quais assentos já foram escolhidos e estão ocupados.<br/>
+    </td>
+  </tr>
+  
+  
+  <tr>
+    <th class="cdu"><b>⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀ </b></th>
+    <th class="cdu"><b>⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀ ⠀⠀⠀</b></th>
+  </tr>
+</table>
