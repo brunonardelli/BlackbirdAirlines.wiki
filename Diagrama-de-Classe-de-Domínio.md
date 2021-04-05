@@ -227,7 +227,7 @@
   
   <tr>
     <td class="cdu"><b>public PesarBagagem()</b></td>
-    <td class="cdu"> Pesagem da bagagem.<br/>
+    <td class="cdu"> Pesar a bagagem do Cliente e verificar se está abaixo de 23kg.<br/>
     </td>
   </tr>
   
