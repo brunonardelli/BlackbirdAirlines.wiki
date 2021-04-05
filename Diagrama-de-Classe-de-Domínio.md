@@ -1,7 +1,7 @@
 ![](https://github.com/bruno-nard/BlackbirdAirlines/blob/main/Wiki_Images/ClasseDominio.PNG)
 
 <h2>📘 Dicionário</h2>
-<h4>Ticket_QRcode</h4>
+<h3>Ticket_QRcode</h3>
 
 <table class="cdu">
   <tr>
@@ -27,7 +27,7 @@
   </tr>
 </table>
 
-<h4>Tripulação</h4>
+<h3>Tripulação</h3>
 
 <table class="cdu">
   <tr>
@@ -53,7 +53,7 @@
   </tr>
 </table>
 
-<h4>Voo</h4>
+<h3>Voo</h3>
 
 <table class="cdu">
   <tr>
@@ -98,7 +98,7 @@
   </tr>
 </table>
 
-<h4>Pagamento</h4>
+<h3>Pagamento</h3>
 
 <table class="cdu">
   <tr>
@@ -132,7 +132,7 @@
   </tr>
 </table>
 
-<h4>Assentos</h4>
+<h3>Assentos</h3>
 
 <table class="cdu">
   <tr>
@@ -166,7 +166,7 @@
   </tr>
 </table>
 
-<h4>EscalaDeVoos</h4>
+<h3>EscalaDeVoos</h3>
 
 <table class="cdu">
   <tr>
@@ -206,7 +206,7 @@
   </tr>
 </table>
 
-<h4>Atendente</h4>
+<h3>Atendente</h3>
 
 <table class="cdu">
   <tr>
@@ -240,7 +240,7 @@
   </tr>
 </table>
 
-<h4>ListaPassageiros</h4>
+<h3>ListaPassageiros</h3>
 
 <table class="cdu">
   <tr>
@@ -255,7 +255,7 @@
   </tr>
 </table>
 
-<h4>Robô</h4>
+<h3>Robô</h3>
 
 <table class="cdu">
 
@@ -283,7 +283,7 @@
   </tr>
 </table>
 
-<h4>Cliente</h4>
+<h3>Cliente</h3>
 
 <table class="cdu">
   <tr>
