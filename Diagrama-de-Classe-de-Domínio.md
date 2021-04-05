@@ -100,19 +100,19 @@
 
 <table class="cdu">
   <tr>
-    <td class="cdu"><b>private Quantidade:: int</b></td>
+    <td class="cdu"><b>private Quantidade::int</b></td>
     <td class="cdu"> Quantidade de passagens que serão compradas.<br/>
     </td>
   </tr>
 
   <tr>
-    <td class="cdu"><b>private Data:: date</b></td>
+    <td class="cdu"><b>private Data::date</b></td>
     <td class="cdu"> Data que o pagamento será efetuado.<br/>
     </td>
   </tr>
 
   <tr>
-    <td class="cdu"><b>private Detalhamento:: string</b></td>
+    <td class="cdu"><b>private Detalhamento::string</b></td>
     <td class="cdu"> Forma em que será efetuado o pagamento (Crédito, Débito, Pix..).<br/>
     </td>
   </tr>
