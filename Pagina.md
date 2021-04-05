@@ -2,10 +2,10 @@
 <h4>TICKET_QRCODE</h4>
 
 <table class="cdu">
-
   <tr>
-    <th class="cdu"><b>public NumeroTicket::int</b></th>
-    <th class="cdu"><b>Gera o número do ticket.</b></th>
+    <td class="cdu"><b>public NumeroTicket::int</b></td>
+    <td class="cdu"> Gera o número do ticket.<br/>
+    </td>
   </tr>
 
   <tr>
