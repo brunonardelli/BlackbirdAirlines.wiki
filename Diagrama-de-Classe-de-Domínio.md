@@ -237,3 +237,24 @@
     <th class="cdu"><b>⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀ ⠀⠀⠀</b></th>
   </tr>
 </table>
+
+<h4>ListaPassageiros</h4>
+
+<table class="cdu">
+  <tr>
+    <td class="cdu"><b>public Adicionar()</b></td>
+    <td class="cdu"> Adiciona o Cliente com a reserva confirmada à Lista.<br/>
+    </td>
+  </tr>
+
+  <tr>
+    <td class="cdu"><b>public Remover()</b></td>
+    <td class="cdu"> Remove o Cliente que cancelou a reserva da Lista.<br/>
+    </td>
+  </tr>
+  
+  <tr>
+    <th class="cdu"><b>⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀ </b></th>
+    <th class="cdu"><b>⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀ ⠀⠀⠀</b></th>
+  </tr>
+</table>
