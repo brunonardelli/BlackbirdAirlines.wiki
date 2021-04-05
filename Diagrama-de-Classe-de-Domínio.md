@@ -203,3 +203,37 @@
     <th class="cdu"><b>⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀ ⠀⠀⠀</b></th>
   </tr>
 </table>
+
+<h4>Atendente</h4>
+
+<table class="cdu">
+  <tr>
+    <td class="cdu"><b>private NumAtend:: int</b></td>
+    <td class="cdu"> ID do atendente.<br/>
+    </td>
+  </tr>
+
+  <tr>
+    <td class="cdu"><b>private Endereço:: string</b></td>
+    <td class="cdu"> Checar o endereço.<br/>
+    </td>
+  </tr>
+  
+  <tr>
+    <td class="cdu"><b>public RealizarCheck-in()</b></td>
+    <td class="cdu"> Realizar o Check-in.<br/>
+    </td>
+  </tr>
+  
+  <tr>
+    <td class="cdu"><b>public PesarBagagem()</b></td>
+    <td class="cdu"> Pesagem da bagagem.<br/>
+    </td>
+  </tr>
+  
+  
+  <tr>
+    <th class="cdu"><b>⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀ </b></th>
+    <th class="cdu"><b>⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀ ⠀⠀⠀</b></th>
+  </tr>
+</table>
