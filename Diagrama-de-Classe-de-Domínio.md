@@ -1,5 +1,5 @@
 <h2>📘 Dicionário</h2>
-<h4>TICKET_QRCODE</h4>
+<h4>Ticket_QRcode</h4>
 
 <table class="cdu">
   <tr>
