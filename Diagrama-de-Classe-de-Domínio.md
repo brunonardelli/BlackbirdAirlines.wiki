@@ -242,12 +242,6 @@
 
 <table class="cdu">
   <tr>
-    <td class="cdu"><b>public Adicionar()</b></td>
-    <td class="cdu"> Adiciona o Cliente com a reserva confirmada à Lista.<br/>
-    </td>
-  </tr>
-
-  <tr>
     <td class="cdu"><b>public Remover()</b></td>
     <td class="cdu"> Remove o Cliente que cancelou a reserva da Lista.<br/>
     </td>
@@ -262,6 +256,13 @@
 <h4>Robô</h4>
 
 <table class="cdu">
+
+  <tr>
+    <td class="cdu"><b>public Adicionar::bool</b></td>
+    <td class="cdu"> Confirma a reserva do Cliente na Lista de Passageiros.<br/>
+    </td>
+  </tr>
+
   <tr>
     <td class="cdu"><b>public AnalisarPagamento()::bool</b></td>
     <td class="cdu"> Robô verifica se o pagamento foi aprovado.<br/>
