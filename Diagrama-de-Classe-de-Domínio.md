@@ -259,7 +259,7 @@
 
   <tr>
     <td class="cdu"><b>public Adicionar::bool</b></td>
-    <td class="cdu"> Confirma a reserva do Cliente na Lista de Passageiros.<br/>
+    <td class="cdu"> Confirma a reserva do Cliente.<br/>
     </td>
   </tr>
 
