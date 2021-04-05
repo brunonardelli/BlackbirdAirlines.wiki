@@ -79,13 +79,13 @@
   </tr>
 
   <tr>
-    <td class="cdu"><b>public Function Chegada()::bool</b></td>
+    <td class="cdu"><b>public Chegada()::bool</b></td>
     <td class="cdu"> O voo pode ou não acontecer.<br/>
     </td>
   </tr>
   
    <tr>
-   <td class="cdu"><b>public Function Partida ()::bool</b></td>
+   <td class="cdu"><b>public Partida ()::bool</b></td>
    <td class="cdu"> O voo pode ou não acontecer.<br/>
    </td>
  </tr>
