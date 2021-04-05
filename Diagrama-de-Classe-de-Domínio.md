@@ -215,7 +215,7 @@
 
   <tr>
     <td class="cdu"><b>private Endereço:: string</b></td>
-    <td class="cdu"> Checar o endereço.<br/>
+    <td class="cdu">  Endereço em que o funcionario reside.<br/>
     </td>
   </tr>
   
