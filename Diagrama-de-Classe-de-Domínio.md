@@ -163,3 +163,43 @@
     <th class="cdu"><b>⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀ ⠀⠀⠀</b></th>
   </tr>
 </table>
+
+<h4>EscalaDeVoos</h4>
+
+<table class="cdu">
+  <tr>
+    <td class="cdu"><b>private NumVoo:: int</b></td>
+    <td class="cdu"> ID do voo.<br/>
+    </td>
+  </tr>
+
+  <tr>
+    <td class="cdu"><b>private DataPartida:: date</b></td>
+    <td class="cdu"> Informação sobre o destino.<br/>
+    </td>
+  </tr>
+
+  <tr>
+    <td class="cdu"><b>private Preço:: float</b></td>
+    <td class="cdu"> Informação sobre o preço do voo<br/>
+    </td>
+  </tr>
+  
+  <tr>
+    <td class="cdu"><b>public Chegada()::bool</b></td>
+    <td class="cdu"> Quando o voo chegará ao destino.<br/>
+    </td>
+  </tr>
+  
+  <tr>
+    <td class="cdu"><b>public Partida ()::bool</b></td>
+    <td class="cdu"> Quando o voo sairá do ponto de partida.<br/>
+    </td>
+  </tr>
+  
+  
+  <tr>
+    <th class="cdu"><b>⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀ </b></th>
+    <th class="cdu"><b>⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀ ⠀⠀⠀</b></th>
+  </tr>
+</table>
