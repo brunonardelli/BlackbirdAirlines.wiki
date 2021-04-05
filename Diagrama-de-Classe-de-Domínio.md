@@ -279,3 +279,48 @@
     <th class="cdu"><b>⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀ ⠀⠀⠀</b></th>
   </tr>
 </table>
+
+<h4>Cliente</h4>
+
+<table class="cdu">
+  <tr>
+    <td class="cdu"><b>private NumIdent:: int</b></td>
+    <td class="cdu"> Cliente informa sua identidade.<br/>
+    </td>
+  </tr>
+
+  <tr>
+    <td class="cdu"><b>private Procura:: string</b></td>
+    <td class="cdu"> Cliente procura o melhor voo.<br/>
+    </td>
+  </tr>
+
+  <tr>
+    <td class="cdu"><b>private Destino:: string</b></td>
+    <td class="cdu"> O cliente procura o destino que deseja viajar.<br/>
+    </td>
+  </tr>
+  
+  <tr>
+    <td class="cdu"><b>private NúmeroAssento:: int</b></td>
+    <td class="cdu"> O Cliente escolhe o número do assento que deseja sentar.<br/>
+    </td>
+  </tr>
+  
+  <tr>
+    <td class="cdu"><b>private DataViagem:: date</b></td>
+    <td class="cdu"> O cliente escolhe a data que ele prefere viajar.<br/>
+    </td>
+  </tr>
+  
+  <tr>
+    <td class="cdu"><b>public Viajar(): bool</b></td>
+    <td class="cdu"> Cliente pode ou não viajar.<br/>
+    </td>
+  </tr>
+  
+  <tr>
+    <th class="cdu"><b>⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀ </b></th>
+    <th class="cdu"><b>⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀ ⠀⠀⠀</b></th>
+  </tr>
+</table>
