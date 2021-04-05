@@ -269,6 +269,12 @@
   </tr>
 
   <tr>
+    <td class="cdu"><b>public Notificar()</b></td>
+    <td class="cdu"> Robô notifica os passageiros e a tripulação.<br/>
+    </td>
+  </tr>
+
+  <tr>
     <th class="cdu"><b>⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀ </b></th>
     <th class="cdu"><b>⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀ ⠀⠀⠀</b></th>
   </tr>
