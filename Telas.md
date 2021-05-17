@@ -19,13 +19,14 @@
 
 ![](https://github.com/bruno-nard/BlackbirdAirlines/blob/main/Wiki_Images/01.destinos.jpg)
 
-![](https://github.com/bruno-nard/BlackbirdAirlines/blob/main/Wiki_Images/BlackBird%20(2)_page-0002.jpg)
+![](https://github.com/bruno-nard/BlackbirdAirlines/blob/main/Wiki_Images/minhasreservas.jpg)
 
-![](https://github.com/bruno-nard/BlackbirdAirlines/blob/main/Wiki_Images/BlackBird%20(2)_page-0003.jpg)
+![](https://github.com/bruno-nard/BlackbirdAirlines/blob/main/Wiki_Images/informacoesadd.jpg)
 
-![](https://github.com/bruno-nard/BlackbirdAirlines/blob/main/Wiki_Images/02.sobre.jpg)
+![](https://github.com/bruno-nard/BlackbirdAirlines/blob/main/Wiki_Images/pagagmento.jpg)
 
-![](https://github.com/bruno-nard/BlackbirdAirlines/blob/main/Wiki_Images/03.contato.jpg)
+![](https://github.com/bruno-nard/BlackbirdAirlines/blob/main/Wiki_Images/minhasreservas2.jpg)
+
 
 ***
 
@@ -50,13 +51,14 @@
 <h2> Felipe Castro </h2>
 
 ***
-![](https://github.com/bruno-nard/BlackbirdAirlines/blob/main/Wiki_Images/minhasreservas.jpg)
 
-![](https://github.com/bruno-nard/BlackbirdAirlines/blob/main/Wiki_Images/pagagmento.jpg)
+![](https://github.com/bruno-nard/BlackbirdAirlines/blob/main/Wiki_Images/BlackBird%20(2)_page-0002.jpg)
 
-![](https://github.com/bruno-nard/BlackbirdAirlines/blob/main/Wiki_Images/informacoesadd.jpg)
+![](https://github.com/bruno-nard/BlackbirdAirlines/blob/main/Wiki_Images/BlackBird%20(2)_page-0003.jpg)
 
-![](https://github.com/bruno-nard/BlackbirdAirlines/blob/main/Wiki_Images/minhasreservas2.jpg)
+![](https://github.com/bruno-nard/BlackbirdAirlines/blob/main/Wiki_Images/02.sobre.jpg)
+
+![](https://github.com/bruno-nard/BlackbirdAirlines/blob/main/Wiki_Images/03.contato.jpg)
 
 ### Para que consiga visualizar pelo Figma.
  
