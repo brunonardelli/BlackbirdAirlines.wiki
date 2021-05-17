@@ -19,9 +19,9 @@
 
 ![](https://github.com/bruno-nard/BlackbirdAirlines/blob/main/Wiki_Images/01.destinos.jpg)
 
-![](https://github.com/bruno-nard/BlackbirdAirlines/blob/main/Wiki_Images/BlackBird%20(2)_page-002.jpg)
+![](https://github.com/bruno-nard/BlackbirdAirlines/blob/main/Wiki_Images/BlackBird%20(2)_page-0002.jpg)
 
-![](https://github.com/bruno-nard/BlackbirdAirlines/blob/main/Wiki_Images/BlackBird%20(2)_page-003.jpg)
+![](https://github.com/bruno-nard/BlackbirdAirlines/blob/main/Wiki_Images/BlackBird%20(2)_page-0003.jpg)
 
 ![](https://github.com/bruno-nard/BlackbirdAirlines/blob/main/Wiki_Images/02.sobre.jpg)
 
