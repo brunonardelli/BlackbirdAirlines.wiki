@@ -23,7 +23,7 @@ Obs: Todos os valores são meramente ilustrativos.
 
 ![](https://github.com/bruno-nard/BlackbirdAirlines/blob/main/Wiki_Images/RealizarCheckIn.png)
 
-![](https://github.com/bruno-nard/BlackbirdAirlines/blob/main/Wiki_Images/PasarBagagem.png)
+![](https://github.com/bruno-nard/BlackbirdAirlines/blob/main/Wiki_Images/PesarBagagem.png)
 
 ![](https://github.com/bruno-nard/BlackbirdAirlines/blob/main/Wiki_Images/AplicaTaxa.png)
 
