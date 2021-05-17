@@ -1,5 +1,4 @@
 <h1> Protótipos de telas do sistema </h1>
-Obs: Todos os valores são meramente ilustrativos.
 
 ***
 
@@ -31,3 +30,11 @@ Obs: Todos os valores são meramente ilustrativos.
 
 <h2> Felipe Castro </h2>
 
+***
+
+
+Para que consiga visualizar pelo Figma.
+ 
+https://www.figma.com/file/IF0jEzwDBA9HY6BWZx2TMm/BlackBird?node-id=9%3A28
+
+Obs: Todos os valores são meramente ilustrativos.
