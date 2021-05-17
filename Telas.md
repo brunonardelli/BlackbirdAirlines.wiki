@@ -4,9 +4,24 @@
 
 <h2> André Schumann </h2>
 
+![](https://github.com/bruno-nard/BlackbirdAirlines/blob/main/Wiki_Images/BlackBird%20(2)_page-0010.jpg)
+
+![](https://github.com/bruno-nard/BlackbirdAirlines/blob/main/Wiki_Images/BlackBird%20(2)_page-0011.jpg)
+
+![](https://github.com/bruno-nard/BlackbirdAirlines/blob/main/Wiki_Images/BlackBird%20(2)_page-0012.jpg)
+
+![](https://github.com/bruno-nard/BlackbirdAirlines/blob/main/Wiki_Images/BlackBird%20(2)_page-0013.jpg)
+
+
 ***
 
 <h2> Breno Pinho </h2>
+
+![](https://github.com/bruno-nard/BlackbirdAirlines/blob/main/Wiki_Images/01.destinos.jpg)
+
+![](https://github.com/bruno-nard/BlackbirdAirlines/blob/main/Wiki_Images/02.sobre.jpg)
+
+![](https://github.com/bruno-nard/BlackbirdAirlines/blob/main/Wiki_Images/03.contato.jpg)
 
 ***
 
@@ -31,9 +46,15 @@
 <h2> Felipe Castro </h2>
 
 ***
+![](https://github.com/bruno-nard/BlackbirdAirlines/blob/main/Wiki_Images/minhasreservas.jpg)
 
+![](https://github.com/bruno-nard/BlackbirdAirlines/blob/main/Wiki_Images/pagagmento.jpg)
 
-Para que consiga visualizar pelo Figma.
+![](https://github.com/bruno-nard/BlackbirdAirlines/blob/main/Wiki_Images/informacoesadd.jpg)
+
+![](https://github.com/bruno-nard/BlackbirdAirlines/blob/main/Wiki_Images/minhasreservas2.jpg)
+
+### Para que consiga visualizar pelo Figma.
  
 https://www.figma.com/file/IF0jEzwDBA9HY6BWZx2TMm/BlackBird?node-id=9%3A28
 
