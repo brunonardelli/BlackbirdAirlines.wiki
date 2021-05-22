@@ -350,7 +350,7 @@
 </table>
 
 <h2>Fluxo Alternativo - Visão Tripulante </h2>
-<h4> Fluxo Alternativo - Passo 3 - Falha QR code <h4>
+<h4> Fluxo Alternativo - Passo 4 - Falha QR code <h4>
 
 <table class="cdu">
 
@@ -361,12 +361,12 @@
 
   <tr>
     <td class="cdu"> - <br/>
-    <td class="cdu"> - 3.1 Sistema encontra falha na leitura do QR Code<br/>
+    <td class="cdu"> - 4.1 Sistema encontra falha na leitura do QR Code<br/>
     </td>
   </tr>
 
   <tr>
-    <td class="cdu"> - 3.2 Cliente é barrado de entrar no avião<br/> </td>
+    <td class="cdu"> - 4.2 Cliente é barrado de entrar no avião<br/> </td>
     <td class="cdu"> - <br/>
     </td>
   </tr>
@@ -376,7 +376,7 @@
   </tr>
 </table>
 
-<h4> Fluxo Alternativo - Passo 4 - Voo longo <h4>
+<h4> Fluxo Alternativo - Passo 5 - Voo longo <h4>
 
 <table class="cdu">
 
