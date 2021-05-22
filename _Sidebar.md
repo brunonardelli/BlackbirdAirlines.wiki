@@ -16,3 +16,7 @@
 **Protótipos**
 
   * [Telas](https://github.com/bruno-nard/BlackbirdAirlines/wiki/Telas)
+
+**Diagramas de Sequência**
+
+  * [Diagrama de Sequência](https://github.com/bruno-nard/BlackbirdAirlines/wiki/Diagramas-de-Sequ%C3%AAncia)
