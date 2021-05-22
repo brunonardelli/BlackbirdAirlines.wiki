@@ -16,4 +16,4 @@
 
 **Protótipos**
 
-  * [Telas](https://github.com/bruno-nard/BlackbirdAirlines/wiki/Telas)
+  * [Protótipo de Tela](https://github.com/bruno-nard/BlackbirdAirlines/wiki/Telas)
