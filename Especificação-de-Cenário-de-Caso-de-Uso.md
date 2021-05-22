@@ -331,7 +331,7 @@
 
   <tr>
     <td class="cdu"> - 1. Robô notifica a Tripulação sobre o voo<br/>
-					 - 2. A tripulação recepciona passageiros<br/> </td>
+					 - 2. A tripulação recepciona passageiros<br/>
 					 - 3. A tripulação verifica os documentos dos passageiros<br/> </td>
     <td class="cdu"> - 4. Sistema verifica o QR Code<br/>
     </td>
