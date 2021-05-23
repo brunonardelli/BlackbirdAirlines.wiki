@@ -2,7 +2,7 @@
 
 ***
 
-<h2> André Schumann </h2>
+<h2> André Schumann Rosso Junior - 4191310-8 </h2>
 
 ![](https://github.com/bruno-nard/BlackbirdAirlines/blob/main/Wiki_Images/BlackBird%20(2)_page-0010.jpg)
 
