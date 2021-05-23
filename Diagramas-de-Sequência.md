@@ -1,4 +1,4 @@
-<h1> Diagrama de Sequência Fronteira </h1>
+<h1> Diagrama de Sequência Boundary/Fronteira </h1>
 
 <h2> Tripulação </h2>
 <h4> André Schumann Rosso Junior - 4191310-8</h4>
@@ -12,6 +12,16 @@
 
 <h2> Atendente </h2>
 <h4> Bruno Nardelli Santiago - 4193361-3</h4>
+
+Ordem da sequência:
+
+* 1. Sistema fornece dados do Cliente e do voo ao Atendente
+* 2. Atendente analisa e realiza o check-in do cliente(nome completo, data de nascimento, RG/CPF)
+* 3. Sistema gera um QR-Code para o Cliente
+* 4. Atendente conclui o Check-in emitindo QR-Code para o Cliente
+* 5. Atendente pesa bagagem para testar o limite de peso
+
+![](https://github.com/bruno-nard/BlackbirdAirlines/blob/main/Wiki_Images/DiagramaSequenciaInicialAtendente.PNG)
 
 ***
 
