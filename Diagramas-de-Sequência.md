@@ -21,7 +21,7 @@ Ordem da sequência:
 * 4. Atendente conclui o Check-in emitindo QR-Code para o Cliente
 * 5. Atendente pesa bagagem para testar o limite de peso
 
-![](https://github.com/bruno-nard/BlackbirdAirlines/blob/main/Wiki_Images/DiagramaSequenciaAtendente.PNG)
+![](https://github.com/bruno-nard/BlackbirdAirlines/blob/main/Wiki_Images/DiagramaSequencAtendente.PNG)
 
 ***
 
