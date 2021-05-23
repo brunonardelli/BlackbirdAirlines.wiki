@@ -15,7 +15,7 @@
 
 ***
 
-<h2> Breno Pinho </h2>
+<h2> Breno Ferreira Pinho - 4193211-0 </h2>
 
 ![](https://github.com/bruno-nard/BlackbirdAirlines/blob/main/Wiki_Images/01.destinos.jpg)
 
@@ -30,7 +30,8 @@
 
 ***
 
-<h2> Bruno Nardelli </h2>
+<h2> Atendente </h2>
+<h4> Bruno Nardelli Santiago - 4193361-3</h4>
 
 ![](https://github.com/bruno-nard/BlackbirdAirlines/blob/main/Wiki_Images/ListaVoos.png)
 
@@ -48,9 +49,8 @@
 
 ***
 
-<h2> Felipe Castro </h2>
+<h2> Felipe Jose De Castro - 3191383-0 </h2>
 
-***
 
 ![](https://github.com/bruno-nard/BlackbirdAirlines/blob/main/Wiki_Images/BlackBird%20(2)_page-0002.jpg)
 
