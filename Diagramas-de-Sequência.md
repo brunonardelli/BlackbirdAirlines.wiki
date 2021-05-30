@@ -32,11 +32,6 @@ Ordem da sequência:
 <h2> Robô </h2>
 <h4> Felipe Jose De Castro - 3191383-0</h4>
 
-* 1. 
-* 2. 
-* 3. 
-* 4. 
-* 5.
 
 
 ***
