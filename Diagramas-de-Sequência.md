@@ -8,6 +8,10 @@
 <h2> Cliente </h2>
 <h4> Breno Ferreira Pinho - 4193211-0</h4>
 
+![](https://github.com/bruno-nard/BlackbirdAirlines/blob/main/Wiki_Images/SequeSimplesCliente1.png)
+![](https://github.com/bruno-nard/BlackbirdAirlines/blob/main/Wiki_Images/SequeSimplesCliente2.png)
+![](https://github.com/bruno-nard/BlackbirdAirlines/blob/main/Wiki_Images/SequeSimplesCliente3.png)
+
 ***
 
 <h2> Atendente </h2>
