@@ -101,7 +101,7 @@
   </tr>
 
   <tr>
-    <td class="cdu"> - 3. Realiza a reserva efetuando a compra<br/>
+    <td class="cdu"> - 3. Cliente preenche o formulário e efetua compra<br/>
 					 - 4. Cliente espera a aprovação<br/>
                      - 5. Robô notifica o Cliente sobre o pagamento aprovado<br/>
 					 - 6. Robô notifica o Cliente sobre as informações do voo<br/> </td>
