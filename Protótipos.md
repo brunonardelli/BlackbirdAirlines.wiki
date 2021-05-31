@@ -17,7 +17,7 @@
 
 <h2> Breno Ferreira Pinho - 4193211-0 </h2>
 
-A página inicial da BlackBird Airlines já possui um sistema onde o cliente pode buscar pelo voo que deseja informando Origem/Destino/Data.
+A página inicial da BlackBird Airlines já possui um sistema onde o cliente pode buscar pelo voo que deseja, informando Origem/Destino/Data.
 
 ![](https://github.com/bruno-nard/BlackbirdAirlines/blob/main/Wiki_Images/01.destinos.jpg)
 
