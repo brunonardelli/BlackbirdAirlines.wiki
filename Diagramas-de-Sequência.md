@@ -1,7 +1,10 @@
 <h1> Diagrama de Sequência Boundary/Fronteira </h1>
 
-<h2> Tripulação </h2>
+<h2> Tripulação/Cliente </h2>
 <h4> André Schumann Rosso Junior - 4191310-8</h4>
+
+![](https://github.com/bruno-nard/BlackbirdAirlines/blob/main/Wiki_Images/SequeSimplesTripulacao.png)
+![](https://github.com/bruno-nard/BlackbirdAirlines/blob/main/Wiki_Images/SequeSimplesCliente4.png)
 
 ***
 
