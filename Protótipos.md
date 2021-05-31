@@ -47,8 +47,9 @@ Caso o Cliente queira rever as informações sobre o voo ou cancelar, é possív
 
 ***
 
-<h2> Atendente </h2>
-<h4> Bruno Nardelli Santiago - 4193361-3</h4>
+<h2> Atendente - Bruno Nardelli Santiago - 4193361-3 </h2>
+
+<h3> - </h3>
 
 ![](https://github.com/bruno-nard/BlackbirdAirlines/blob/main/Wiki_Images/ListaVoos.png)
 
