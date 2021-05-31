@@ -49,19 +49,39 @@ Caso o Cliente queira rever as informações sobre o voo ou cancelar, é possív
 
 <h2> Atendente - Bruno Nardelli Santiago - 4193361-3 </h2>
 
-<h3> - </h3>
+<h3> Lista de Passageiros </h3>
+
+O sistema disponibiliza todos os voos para que o Atendente faça o check-in.
 
 ![](https://github.com/bruno-nard/BlackbirdAirlines/blob/main/Wiki_Images/ListaVoos.png)
 
+Para o Atendente ter mais informações sobre o voo.
+
 ![](https://github.com/bruno-nard/BlackbirdAirlines/blob/main/Wiki_Images/VooDetalhes.png)
+
+<h3> Realizar o check-in </h3>
+
+Lista com os passageiros de um determinado voo, para verificação.
 
 ![](https://github.com/bruno-nard/BlackbirdAirlines/blob/main/Wiki_Images/CheckIn.png)
 
+Informações do perfil do passageiro, para emitir o QR-Code.
+
 ![](https://github.com/bruno-nard/BlackbirdAirlines/blob/main/Wiki_Images/Perfil.png)
+
+<h3> Pesar Bagagem </h3>
+
+O Atendente realiza a pesagem para verificar se tem peso extra.
 
 ![](https://github.com/bruno-nard/BlackbirdAirlines/blob/main/Wiki_Images/RealizarCheckIn.png)
 
+Realizando a pesagem.
+
 ![](https://github.com/bruno-nard/BlackbirdAirlines/blob/main/Wiki_Images/PesarBagagem.png)
+
+<h3> Pagar Taxa </h3>
+
+Caso o peso esteja acima do permitido haverá uma cobrança.
 
 ![](https://github.com/bruno-nard/BlackbirdAirlines/blob/main/Wiki_Images/AplicaTaxa.png)
 
