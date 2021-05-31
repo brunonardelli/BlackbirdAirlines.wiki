@@ -27,7 +27,7 @@ Após fazer a busca o Cliente é levado para outra página onde conseguirá sele
 
 Após selecionar o Voo ele terá que preencher um formulário com algumas informações pessoais.
 
-![](https://github.com/bruno-nard/BlackbirdAirlines/blob/main/Wiki_Images/FormularioPreencher.jpg)
+![](https://github.com/bruno-nard/BlackbirdAirlines/blob/main/Wiki_Images/FormularioPreencher.png)
 
 E como último passo para Realizar sua Reserva terá que efetuar o pagamento via PayPal.
 
