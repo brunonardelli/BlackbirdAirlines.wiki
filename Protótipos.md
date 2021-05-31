@@ -15,15 +15,20 @@
 
 ***
 
-<h2> Breno Ferreira Pinho - 4193211-0 </h2>
+<h2> Cliente - Breno Ferreira Pinho - 4193211-0 </h2>
+
+<h3> Buscar Voo </h3>
 
 A página inicial da BlackBird Airlines já possui um sistema onde o cliente pode buscar pelo voo que deseja, informando Origem/Destino/Data.
+
 
 ![](https://github.com/bruno-nard/BlackbirdAirlines/blob/main/Wiki_Images/01.destinos.jpg)
 
 Após fazer a busca o Cliente é levado para outra página onde conseguirá selecionar o Voo que deseja.
 
 ![](https://github.com/bruno-nard/BlackbirdAirlines/blob/main/Wiki_Images/minhasreservas.jpg)
+
+<h3> Realizar Reserva </h3>
 
 Após selecionar o Voo ele terá que preencher um formulário com algumas informações pessoais.
 
@@ -32,6 +37,8 @@ Após selecionar o Voo ele terá que preencher um formulário com algumas inform
 E como último passo para Realizar sua Reserva terá que efetuar o pagamento via PayPal.
 
 ![](https://github.com/bruno-nard/BlackbirdAirlines/blob/main/Wiki_Images/pagagmento.jpg)
+
+<h3> Verificar Reserva </h3>
 
 Caso o Cliente queira rever as informações sobre o voo ou cancelar, é possível fazer isso na página "Minhas Reservas".
 
