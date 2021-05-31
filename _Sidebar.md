@@ -8,7 +8,7 @@
 
   * [Caso de Uso](https://github.com/bruno-nard/BlackbirdAirlines/wiki/Diagrama-de-Caso-de-Uso)
   * [Classe de Domínio](https://github.com/bruno-nard/BlackbirdAirlines/wiki/Diagrama-de-Classe-de-Dom%C3%ADnio)
-  * [Diagramas de Sequência](https://github.com/bruno-nard/BlackbirdAirlines/wiki/Diagramas-de-Sequ%C3%AAncia)
+  * [Diagramas de Sequência Inicial](https://github.com/bruno-nard/BlackbirdAirlines/wiki/Diagramas-de-Sequ%C3%AAncia)
 
 **Especificação de Cenário**
 
